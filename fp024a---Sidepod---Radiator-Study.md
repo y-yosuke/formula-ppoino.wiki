@@ -1,4 +1,4 @@
-## fp024a - Sidepod / Radiator Study
+# fp024a - Sidepod / Radiator Study
 
 This study is based on simulations as in below.
 
@@ -9,13 +9,34 @@ This study is based on simulations as in below.
 - fp-023b - Front Aero Devices
   - https://www.simscale.com/projects/yosukegb4/fp-023b_control/
 
-### Contents
+## Contents
 
 - Simulations
-  - Model with some mechanical design updates
+  - Model with Updates
   - Radiator Models
   - Sidepod C
   - Sidepod Radiator Outlet Louvers
   - Radiator Duct D
   - Radiator Duct Turning Vanes
 - Summary
+
+---
+
+## Simulations
+
+### Model with Updates
+
+
+### Radiator Models
+
+### Sidepod C
+
+### Sidepod Radiator Outlet Louvers
+
+### Radiator Duct D
+
+### Radiator Duct Turning Vanes
+
+---
+
+## Summary
