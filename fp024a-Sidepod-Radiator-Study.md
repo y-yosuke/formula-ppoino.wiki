@@ -32,7 +32,7 @@ This study is based on simulations as in below.
 
 ![fp024a_cfd_model-with-updates_pressure_rear-view](https://user-images.githubusercontent.com/3119480/37860976-b3d01840-2f73-11e8-8ce7-9f06d6257d32.png)
 
-Body and Wheels
+Coefficients of Forces on Body and Wheels
 
 Coef.	|	Control	|	Model with Updates	|	Difference	|	Difference %	|	Remarks
 ---|---:|---:|---:|---:|	---
@@ -44,7 +44,7 @@ Clr	|	-0.1586	|	-0.1249	| **0.0336**	| **-21.2**	|
 CoP	|	0.7425	|	0.6959	|	-0.0466	|	-4.7	|	
 L/D	|	-0.3780	|	-0.3185	|	0.0595	|	-15.7	|	
 
-Body Only (without Wheels)
+Coefficients of Forces on  Body Only (without Wheels)
 
 Coef.	|	Control	|	Model with Updates	|	Difference	|	Difference %	|	Remarks
 ---|---:|---:|---:|---:|	---
