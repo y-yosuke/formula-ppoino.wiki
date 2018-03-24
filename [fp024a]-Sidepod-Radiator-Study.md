@@ -40,6 +40,8 @@ Major changes are as follows.
 
 ![fp024a_cfd_model-with-updates_pressure_rear-view](https://user-images.githubusercontent.com/3119480/37860976-b3d01840-2f73-11e8-8ce7-9f06d6257d32.png)
 
+---
+
 Coefficients of Forces on Body and Wheels
 
 Coef.	|	Control	|	Model with Updates	|	Difference	|	Difference %	|	Remarks
@@ -65,6 +67,8 @@ CoP	|	0.6104	|	0.5453	|	-0.0651	|	-6.5	|
 L/D	|	-0.5643	|	-0.4786	|	0.0856	|	-15.2	|	
 
 - Control : Re-calc. fp024d / Side Mirror - 30mm Higher & 20mm Outer
+
+---
 
 The drags and the front downforces are almost the same, but the rear downforce decreased significantly at the model with updates.
 
