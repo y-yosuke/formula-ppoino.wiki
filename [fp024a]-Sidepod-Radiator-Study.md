@@ -63,6 +63,7 @@ Clr	|	-0.1561	|	-0.1186	| **0.0374**	| **-24.0**	|
 CoP	|	0.6104	|	0.5453	|	-0.0651	|	-6.5	|	
 L/D	|	-0.5643	|	-0.4786	|	0.0856	|	-15.2	|	
 
+The drags and the front downforces are almost the same, but the rear downforce decreased significantly at the model with updates.
 
 ![fp024a_cfd_model-with-updates_pressure_bottom-view](https://user-images.githubusercontent.com/3119480/37860975-b3a4bbb4-2f73-11e8-94e0-48dcc0e3cb3a.png)
 
