@@ -34,7 +34,7 @@ This study is based on simulations as in below.
 
 Body and Wheels
 
-Coef.	|	Control	|	Rebuild Model	|	Difference	|	Difference %	|	Remarks
+Coef.	|	Control	|	Model with Updates	|	Difference	|	Difference %	|	Remarks
 ---	|	---	|	---	|	---	|	---	|	---
 Cm	|	0.0518	|	0.0352	|	-0.0166	|	-32.1	|	
 Cd	|	0.5649	|	0.5637	|	-0.0013	|	-0.2	|	
@@ -46,7 +46,7 @@ L/D	|	-0.3780	|	-0.3185	|	0.0595	|	-15.7	|
 
 Body Only (without Wheels)
 
-Coef.	|	Control	|	Rebuild Model	|	Difference	|	Difference %	|	Remarks
+Coef.	|	Control	|	Model with Updates	|	Difference	|	Difference %	|	Remarks
 ---	|	---	|	---	|	---	|	---	|	---
 Cm	|	0.0282	|	0.0099	|	-0.0184	|	-65.1	|	
 Cd	|	0.4531	|	0.4545	|	0.0014	|	0.3	|	
