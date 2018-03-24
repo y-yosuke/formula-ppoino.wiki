@@ -64,6 +64,8 @@ Clr	|	-0.1561	|	-0.1186	| **0.0374**	| **-24.0**	|
 CoP	|	0.6104	|	0.5453	|	-0.0651	|	-6.5	|	
 L/D	|	-0.5643	|	-0.4786	|	0.0856	|	-15.2	|	
 
+- Control : Re-calc. fp024d / Side Mirror - 30mm Higher & 20mm Outer
+
 The drags and the front downforces are almost the same, but the rear downforce decreased significantly at the model with updates.
 
 I searched for the causes and found some low pressure areas are decreasing on the bottom side of the stepped floor and the rear bumper.
