@@ -70,7 +70,7 @@ I searched for the causes and found some low pressure areas are decreasing on th
 
 ![fp024a_cfd_model-with-updates_pressure_bottom-view](https://user-images.githubusercontent.com/3119480/37860975-b3a4bbb4-2f73-11e8-94e0-48dcc0e3cb3a.png)
 
-Although the rear downforce is decreasing, since it is a model which the car designs are more applied to, the simulations are based on this model afterwards.
+Although the rear downforce is decreasing, since it is a model which the car designs are more applied to, simulations will be based on this model afterwards.
 
 ### Radiator Models
 
