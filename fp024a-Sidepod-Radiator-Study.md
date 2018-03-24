@@ -30,7 +30,9 @@ This study is based on simulations as in below.
 ### Model with Updates
 
 
+![fp024a_cfd_model-with-updates_pressure_bottom-view](https://user-images.githubusercontent.com/3119480/37860975-b3a4bbb4-2f73-11e8-94e0-48dcc0e3cb3a.png)
 
+![fp024a_cfd_model-with-updates_pressure_rear-view](https://user-images.githubusercontent.com/3119480/37860976-b3d01840-2f73-11e8-8ce7-9f06d6257d32.png)
 
 
 
