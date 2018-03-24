@@ -35,6 +35,7 @@ Major changes are as follows.
 
 - Opening holes for suspension arms on the rear bodywork
 - Opening a upper hole on the rear bodywork end
+- Reflecting designs of mechanical parts inside the bodywork
 - Modifying suspension geometries and arm designs
 
 ![fp024a_cfd_model-with-updates_pressure_rear-view](https://user-images.githubusercontent.com/3119480/37860976-b3d01840-2f73-11e8-8ce7-9f06d6257d32.png)
