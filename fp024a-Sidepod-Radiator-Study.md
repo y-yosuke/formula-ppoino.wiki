@@ -35,7 +35,7 @@ This study is based on simulations as in below.
 Body and Wheels
 
 Coef.	|	Control	|	Model with Updates	|	Difference	|	Difference %	|	Remarks
----	|	---	|	---	:|	---	|	---	|	---
+---	|	---	|---:|	---	|	---	|	---
 Cm	|	0.0518	|	0.0352	|	-0.0166	|	-32.1	|	
 Cd	|	0.5649	|	0.5637	|	-0.0013	|	-0.2	|	
 Cl	|	-0.2135	|	-0.1795	|	0.0340	|	-15.9	|	
