@@ -65,7 +65,7 @@ L/D	|	-0.5643	|	-0.4786	|	0.0856	|	-15.2	|
 
 The drags and the front downforces are almost the same, but the rear downforce decreased significantly at the model with updates.
 
-I searched for the causes and found some low pressure areas are decreasing on the bottom side of the floor and the rear bumper.
+I searched for the causes and found some low pressure areas are decreasing on the bottom side of the stepped floor and the rear bumper.
 
 ![fp024a_cfd_model-with-updates_pressure_bottom-view](https://user-images.githubusercontent.com/3119480/37860975-b3a4bbb4-2f73-11e8-94e0-48dcc0e3cb3a.png)
 
