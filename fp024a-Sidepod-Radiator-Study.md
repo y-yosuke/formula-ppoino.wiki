@@ -47,7 +47,7 @@ L/D	|	-0.3780	|	-0.3185	|	0.0595	|	-15.7	|
 Body Only (without Wheels)
 
 Coef.	|	Control	|	Model with Updates	|	Difference	|	Difference %	|	Remarks
----	|	---	|	---	|	---	|	---	|	---
+---|---:|---:|---:|---:|	---
 Cm	|	0.0282	|	0.0099	|	-0.0184	|	-65.1	|	
 Cd	|	0.4531	|	0.4545	|	0.0014	|	0.3	|	
 Cl	|	-0.2557	|	-0.2176	|	0.0381	|	-14.9	|	
