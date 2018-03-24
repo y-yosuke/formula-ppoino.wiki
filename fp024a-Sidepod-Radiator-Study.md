@@ -44,7 +44,7 @@ Clr	|	-0.1586	|	-0.1249	| **0.0336**	| **-21.2**	|
 CoP	|	0.7425	|	0.6959	|	-0.0466	|	-4.7	|	
 L/D	|	-0.3780	|	-0.3185	|	0.0595	|	-15.7	|	
 
-Coefficients of Forces on  Body Only (without Wheels)
+Coefficients of Forces on Body Only (without Wheels)
 
 Coef.	|	Control	|	Model with Updates	|	Difference	|	Difference %	|	Remarks
 ---|---:|---:|---:|---:|	---
