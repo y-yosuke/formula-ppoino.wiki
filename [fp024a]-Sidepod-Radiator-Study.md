@@ -82,6 +82,16 @@ Although the rear downforce is decreasing, since it is a model which the car des
 
 ### Radiator Models
 
+- Radiator - Control : 126 Holes (14x9)
+  - 20mm x 20mm Square Holes / 30mm Pitch / Depth 35mm
+  - Duct : Area = 120523.294 (+/- 0.00023) square millimeters
+  - Not Hole : Area = 70123.2943 (+/- 0.00023) square millimeters
+  - Opening 41.8% : (120523.294-70123.2943)/120523.294 = 0.41817642073
+- Radiatro - Control : 504 Holes (28x18)
+  - 10mm x 10mm Square Holes / 15mm Pitch / Depth 35mm
+  - Duct : Area = 120523.294 (+/- 0.00023) square millimeters
+  - Not Hole : Area = 70123.2943 (+/- 0.00023) square millimeters
+  - Opening 41.8% : (120523.294-70123.2943)/120523.294 = 0.41817642073
 Radiator Models
 ![fp024a_cfd_radiatormodel-none](https://user-images.githubusercontent.com/3119480/37871693-3fe389a0-302f-11e8-82df-73d5ba8acf55.png)
 
