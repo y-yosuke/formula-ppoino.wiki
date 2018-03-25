@@ -102,7 +102,14 @@ Radiator Model - 20mm x 20mm Holes
 Radiator Model - 10mm x 10mm Holes
 ![fp024a_cfd_radiatormodel-10mmx10mm](https://user-images.githubusercontent.com/3119480/37871691-3f9679c6-302f-11e8-906e-9cbaba386910.png)
 
-### Sidepod C
+### Sidepod C / Radiator Duct C
+
+Sidepod C & Radiator Duct C Difference Images
+
+![fp024a_cfd_sidepod-c-diff](https://user-images.githubusercontent.com/3119480/37872901-e5cd6180-304b-11e8-9c5f-3efadc42fc0b.gif)
+
+![fp024a_cfd_radiator-c-diff](https://user-images.githubusercontent.com/3119480/37872900-e59d58d2-304b-11e8-8715-01a28353b87d.gif)
+
 
 ### Sidepod Radiator Outlet Louvers
 
