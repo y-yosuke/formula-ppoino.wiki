@@ -17,7 +17,7 @@ This study is based on simulations as in below.
 - Simulations
   - Model with Updates
   - Radiator Models
-  - Sidepod C
+  - Sidepod C / Radiator Duct C
   - Sidepod Radiator Outlet Louvers
   - Radiator Duct D
   - Radiator Duct Turning Vanes
