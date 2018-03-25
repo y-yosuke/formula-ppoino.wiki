@@ -78,6 +78,8 @@ I searched for the causes and found some low pressure areas are decreasing on th
 
 Although the rear downforce is decreasing, since it is a model which the car designs are more applied to, simulations will be based on this model afterwards.
 
+---
+
 ### Radiator Models
 
 Radiator Models
