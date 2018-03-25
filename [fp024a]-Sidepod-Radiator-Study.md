@@ -34,7 +34,7 @@ The bodyworks are basically the same with the former model in fp-023d simulation
 Major changes are as follows.
 
 - Opening holes for suspension arms on the rear bodywork
-- Opening a upper hole on the rear bodywork end
+- Opening an upper hole on the rear bodywork end
 - Applying designs of mechanical parts inside the bodywork
 - Modifying suspension geometries and arm designs
 
