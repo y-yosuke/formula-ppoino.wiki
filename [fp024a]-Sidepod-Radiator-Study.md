@@ -104,7 +104,7 @@ Radiator Model - 10mm x 10mm Holes
 
 ### Sidepod C / Radiator Duct C
 
-Sidepod C & Radiator Duct C Difference Images
+Sidepod C & Radiator Duct C Difference GIF Images
 
 ![fp024a_cfd_sidepod-c-diff](https://user-images.githubusercontent.com/3119480/37872901-e5cd6180-304b-11e8-9c5f-3efadc42fc0b.gif)
 
