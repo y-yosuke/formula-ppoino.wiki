@@ -93,11 +93,13 @@ Although the rear downforce is decreasing, since it is a model which the car des
   - Not Hole Area = 70123.2943 (+/- 0.00023) square millimeters
   - Opening 41.8% : (120523.294-70123.2943)/120523.294 = 0.41817642073
 
-Radiator Models
+Radiator Model - None
 ![fp024a_cfd_radiatormodel-none](https://user-images.githubusercontent.com/3119480/37871693-3fe389a0-302f-11e8-82df-73d5ba8acf55.png)
 
+Radiator Model - 20mm x 20mm Holes
 ![fp024a_cfd_radiatormodel-20mmx20mm](https://user-images.githubusercontent.com/3119480/37871692-3fbc88dc-302f-11e8-8454-c5912204ef46.png)
 
+Radiator Model - 10mm x 10mm Holes
 ![fp024a_cfd_radiatormodel-10mmx10mm](https://user-images.githubusercontent.com/3119480/37871691-3f9679c6-302f-11e8-906e-9cbaba386910.png)
 
 ### Sidepod C
