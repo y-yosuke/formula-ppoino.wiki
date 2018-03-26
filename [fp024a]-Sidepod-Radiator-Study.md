@@ -116,6 +116,7 @@ Sidepod C & Radiator Duct C Difference GIF Images
 ### Sidepod Radiator Outlet Louvers
 
 Sidepod C - Louvers
+![fp024a_cfd_sidepod-c_louvers](https://user-images.githubusercontent.com/3119480/37889310-a0e74f66-3106-11e8-86b5-70c0628e0c25.gif)
 
 Sidepod C - Louver Lower
 ![fp024a_cfd_sidepod-c_louver_lwr](https://user-images.githubusercontent.com/3119480/37888985-359abeb0-3105-11e8-9edf-69f7ef4e1ffc.png)
