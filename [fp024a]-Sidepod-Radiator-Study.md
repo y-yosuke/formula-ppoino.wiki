@@ -137,6 +137,8 @@ Sidepod C - Louver Upper
 
 Coefficients of Forces on Body and Wheels
 
+<span style="font-size: 8px;">
+
 Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver Lwr Bwd / Top Half | Louver Upr | Remarks
 :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---
  Cm  |  0.0334 |    0.0322   |    0.0329   |   0.0312   |   0.0321   |  0.0311 | 
@@ -159,6 +161,8 @@ Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver
  Clr | -0.1156 | -0.1110 | **-0.1138** | -0.1086 |  -0.1123   | -0.1097 | 
  CoP |  0.5374 |  0.5330 |    0.5354   |  0.5291 |   0.5326   |  0.5282 | 
  L/D | -0.4742 | -0.4570 |   -0.4681   | -0.4512 |  -0.4644   | -0.4559 | 
+
+</span>
 
 ---
 
