@@ -115,6 +115,23 @@ Sidepod C & Radiator Duct C Difference GIF Images
 
 ### Sidepod Radiator Outlet Louvers
 
+Sidepod C - Louvers
+
+Sidepod C - Louver Lower
+![fp024a_cfd_sidepod-c_louver_lwr](https://user-images.githubusercontent.com/3119480/37888985-359abeb0-3105-11e8-9edf-69f7ef4e1ffc.png)
+
+Sidepod C - Louver Lower / Top Half
+![fp024a_cfd_sidepod-c_louver_lwr_top-half](https://user-images.githubusercontent.com/3119480/37888984-3566612e-3105-11e8-8cce-c59d7ca8d8f2.png)
+
+Sidepod C - Louver Lower Backward
+![fp024a_cfd_sidepod-c_louver_lwr_bwd](https://user-images.githubusercontent.com/3119480/37888983-353029b0-3105-11e8-97fd-740fcc91f161.png)
+
+Sidepod C - Louver Lower Backward / Top Half
+![fp024a_cfd_sidepod-c_louver_lwr_bwd_top-half](https://user-images.githubusercontent.com/3119480/37888982-34fd3d66-3105-11e8-8226-c2636224a5e9.png)
+
+Sidepod C - Louver Upper
+![fp024a_cfd_sidepod-c_louver_upr](https://user-images.githubusercontent.com/3119480/37888986-35c4810a-3105-11e8-900c-7b053a1266dc.png)
+
 ### Radiator Duct D
 
 ### Radiator Duct Turning Vanes
