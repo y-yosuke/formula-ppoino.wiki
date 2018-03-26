@@ -117,7 +117,7 @@ Sidepod C & Radiator Duct C Difference GIF Images
 Coefficients of Forces on Body and Wheels
 
 Coef. | Control	| Sidepod C | Difference | Difference %	| Remarks
- :--- |   ---:  |    ---:   |    ---:    |     ---:     | ---
+:---- | ------: | --------: | ---------: | -----------: | ---
   Cm  |  0.0356	|    0.0334 |  -0.0022   |       -6.2   | 
   Cd  |  0.5638	|    0.5632 |  -0.0006	 |       -0.1   | 
   Cl  | -0.1806 |   -0.1770 |   0.0036	 |       -2.0   | 
@@ -129,15 +129,15 @@ Coef. | Control	| Sidepod C | Difference | Difference %	| Remarks
 
 Coefficients of Forces on Body Only (without Wheels)
 
-Coef.	|	Control	|	Sidepod C	|	Difference	|	Difference %	|	Remarks
-:---	|	---:	|	---:	|	---:	|	---:	|	---
-Cm	|	0.0104	|	0.0080	|	-0.0024	|	-22.8	|	
-Cd	|	0.4548	|	0.4537	|	-0.0011	|	-0.2	|	
-Cl	|	-0.2188	|	-0.2151	|	0.0036	|	-1.7	|	
-Clf	|	-0.0990	|	-0.0995	|	-0.0006	|	0.6	|	
-Clr	|	-0.1198	|	-0.1156	|	0.0042	|	-3.5	|	
-CoP	|	0.5476	|	0.5374	|	-0.0103	|	-1.0	|	
-L/D	|	-0.4811	|	-0.4742	|	0.0069	|	-1.4	|	
+Coef. | Control | Sidepod C | Difference | Difference % | Remarks
+:---- | ------: | --------: | ---------: | -----------: | ---
+  Cm  |  0.0104 |    0.0080 |  -0.0024   |      -22.8   | 
+  Cd  |  0.4548 |    0.4537 |  -0.0011   |       -0.2   |	 
+  Cl  | -0.2188 |   -0.2151 |   0.0036   |       -1.7   |	 
+  Clf | -0.0990 |   -0.0995 |  -0.0006   |        0.6   |	
+  Clr | -0.1198 |   -0.1156 | **0.0042** |     **-3.5** |	
+  CoP |  0.5476 |    0.5374 |  -0.0103   |       -1.0   |	
+  L/D | -0.4811 |   -0.4742 |   0.0069   |       -1.4   |
 
 - Control : Radiator Holes 10mm x 10mm
 
