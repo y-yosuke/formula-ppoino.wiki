@@ -114,6 +114,9 @@ Sidepod C & Radiator Duct C Difference GIF Images
 
 ---
 
+- Sidepod C / Radiator Holes 10mm x 10mm
+  - Control : Radiator Holes 10mm x 10mm
+
 Coefficients of Forces on Body and Wheels
 
 Coef.	|	Control	|	Sidepod C	|	Difference	|	Difference %	|	Remarks
