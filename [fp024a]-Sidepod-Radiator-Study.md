@@ -146,6 +146,12 @@ Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver
  L/D | -0.3143 |   -0.3019   |   -0.3098   | -0.2972 | -0.3069 | -0.3008 |
  RF  |  0.1551 |  **0.2319** |    0.1939   |  0.2056 |  0.1857 |  0.2133 | Radiator Flow m^3/s
 
+Coefficients of Force on Body Only (without Wheels)
+
+Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver Lwr Bwd / Top Half | Louver Upr | Remarks
+:---: | ---: | ---: | ---: | ---: | ---: | ---: | ---
+
+
 ### Radiator Duct D
 
 ### Radiator Duct Turning Vanes
