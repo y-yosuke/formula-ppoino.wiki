@@ -133,7 +133,9 @@ Sidepod C - Louver Lower Backward / Top Half
 Sidepod C - Louver Upper
 ![fp024a_cfd_sidepod-c_louver_upr](https://user-images.githubusercontent.com/3119480/37888986-35c4810a-3105-11e8-900c-7b053a1266dc.png)
 
-Coefficients of Force on Body and Wheels
+---
+
+Coefficients of Forces on Body and Wheels
 
 Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver Lwr Bwd / Top Half | Louver Upr | Remarks
 :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---
@@ -146,17 +148,20 @@ Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver
  L/D | -0.3143 |   -0.3019   |   -0.3098   | -0.2972 | -0.3069 | -0.3008 |
  RF  |  0.1551 |  **0.2319** |    0.1939   |  0.2056 |  0.1857 |  0.2133 | Radiator Flow m^3/s
 
-Coefficients of Force on Body Only (without Wheels)
+Coefficients of Forces on Body Only (without Wheels)
 
 Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver Lwr Bwd / Top Half | Louver Upr | Remarks
 :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---
- Cm  |  0.0080 |  0.0069  |  0.0075  |  0.0060  |  0.0069 |  0.0059 | 
- Cd  |  0.4537 |  0.4557  |  0.4542  |  0.4550  |  0.4541 |  0.4555 | 
- Cl  | -0.2151 | -0.2083  | -0.2126  | -0.2053  | -0.2109 | -0.2077 | 
- Clf | -0.0995 | -0.0973  | -0.0988  | -0.0967  | -0.0986 | -0.0980 | 
- Clr | -0.1156 | -0.1110  | -0.1138  | -0.1086  | -0.1123 | -0.1097 | 
- CoP |  0.5374 |  0.5330  |  0.5354  |  0.5291  |  0.5326 |  0.5282 | 
- L/D | -0.4742 | -0.4570  | -0.4681  | -0.4512  | -0.4644 | -0.4559 | 
+ Cm  |  0.0080 |  0.0069 |    0.0075   |  0.0060 |   0.0069   |  0.0059 | 
+ Cd  |  0.4537 |  0.4557 |  **0.4542** |  0.4550 | **0.4541** |  0.4555 | 
+ Cl  | -0.2151 | -0.2083 | **-0.2126** | -0.2053 |  -0.2109   | -0.2077 | 
+ Clf | -0.0995 | -0.0973 |   -0.0988   | -0.0967 |  -0.0986   | -0.0980 | 
+ Clr | -0.1156 | -0.1110 | **-0.1138** | -0.1086 |  -0.1123   | -0.1097 | 
+ CoP |  0.5374 |  0.5330 |    0.5354   |  0.5291 |   0.5326   |  0.5282 | 
+ L/D | -0.4742 | -0.4570 |   -0.4681   | -0.4512 |  -0.4644   | -0.4559 | 
+
+---
+
 
 
 ### Radiator Duct D
