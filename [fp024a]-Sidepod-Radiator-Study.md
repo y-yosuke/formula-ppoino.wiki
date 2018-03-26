@@ -135,9 +135,7 @@ Sidepod C - Louver Upper
 
 ---
 
-<span style="font-size: 18px;">
 Coefficients of Forces on Body and Wheels
-</span>
 
 Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver Lwr Bwd / Top Half | Louver Upr | Remarks
 :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---
