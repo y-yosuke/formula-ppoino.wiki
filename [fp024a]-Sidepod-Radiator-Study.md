@@ -275,7 +275,7 @@ Sidepod C - Louver Upr
 Coefficients of Forces on Body and Wheels
 
 Coef. | Duct C | Duct D | Difference | Difference % | Remarks
----   |	--- | --- | --- | --- | ---
+:---  |	---: | ---: | ---: | ---: | ---
  Cm   |  0.0334 |  0.0334 |  0.0000 | -0.1 | 
  Cd   |  0.5632 |  0.5634 |  0.0002 |  0.0 | 
  Cl   | -0.1770 | -0.1770 |  0.0001 |  0.0 | 
@@ -288,7 +288,7 @@ Coef. | Duct C | Duct D | Difference | Difference % | Remarks
 Coefficients of Forces on Body Only (without Wheels)
 
 Coef. | Duct C | Duct D | Difference | Difference % | Remarks
----   |	--- | --- | --- | --- | ---
+:---  |	---: | ---: | ---: | ---: | ---
  Cm   |  0.0080 |  0.0080 | -0.0001 | -1.0 |	
  Cd   |  0.4537 |  0.4539 |  0.0002 |  0.0 | 
  Cl   | -0.2151 | -0.2149 |  0.0002 | -0.1 | 
