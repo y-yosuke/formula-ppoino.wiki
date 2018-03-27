@@ -84,13 +84,13 @@ Although the rear downforce is decreasing, since it is a model which the car des
 
 - Radiator Model : 20mm x 20mm Square Holes 
   - 14 x 9 = 126 Holes / 30mm Pitch / Depth 35mm
-  - Duct Area = 120523.294 (+/- 0.00023) square millimeters
-  - Not Hole Area = 70123.2943 (+/- 0.00023) square millimeters
+  - Duct Area = 120523.294 (+/- 0.00023) mm<sup>2</sup>
+  - Not Hole Area = 70123.2943 (+/- 0.00023) mm<sup>2</sup>
   - Opening 41.8% : (120523.294-70123.2943)/120523.294 = 0.41817642073
 - Radiator Model : 10mm x 10mm Square Holes
   - 28 x 18 = 504 Holes / 15mm Pitch / Depth 35mm
-  - Duct Area = 120523.294 (+/- 0.00023) square millimeters
-  - Not Hole Area = 70123.2943 (+/- 0.00023) square millimeters
+  - Duct Area = 120523.294 (+/- 0.00023) mm<sup>2</sup>
+  - Not Hole Area = 70123.2943 (+/- 0.00023) mm<sup>2</sup>
   - Opening 41.8% : (120523.294-70123.2943)/120523.294 = 0.41817642073
 
 Radiator Model - None
