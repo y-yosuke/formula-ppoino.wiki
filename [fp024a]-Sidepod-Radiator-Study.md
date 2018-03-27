@@ -93,7 +93,7 @@ Although the rear downforce is decreasing, since it is a model which the car des
   - Not Hole Area = 70123.2943 (+/- 0.00023) mm<sup>2</sup>
   - Opening 41.8% : (120523.294-70123.2943)/120523.294 = 0.41817642073
 
-Radiator Model - None
+Radiator Model - None : Control
 ![fp024a_cfd_radiatormodel-none](https://user-images.githubusercontent.com/3119480/37871693-3fe389a0-302f-11e8-82df-73d5ba8acf55.png)
 
 Radiator Model - 20mm x 20mm Holes
@@ -101,6 +101,21 @@ Radiator Model - 20mm x 20mm Holes
 
 Radiator Model - 10mm x 10mm Holes
 ![fp024a_cfd_radiatormodel-10mmx10mm](https://user-images.githubusercontent.com/3119480/37871691-3f9679c6-302f-11e8-906e-9cbaba386910.png)
+
+---
+
+Coef. | Control | Diff | 20mm x 20mm | Diff | 10mm x 10mm | Remarks
+:--- | ---: | ---: | ---: | ---: | ---: | ---
+ Cm  |  0.0352 |  *0.0001* |  0.0353 |  *0.0003* |  0.0356 | 
+ Cd  |  0.5637 |  *0.0001* |  0.5637 |  *0.0000* |  0.5638 | 
+ Cl  | -0.1795 | *-0.0014* | -0.1810 |  *0.0004* | -0.1806 | 
+ Clf | -0.0546 | *-0.0006* | -0.0552 |  *0.0005* | -0.0547 | 
+ Clr | -0.1249 | *-0.0008* | -0.1258 | *-0.0002* | -0.1259 | 
+ CoP |  0.6959 | *-0.0009* |  0.6950 |  *0.0022* |  0.6973 | 
+ L/D | -0.3185 | *-0.0025* | -0.3210 |  *0.0007* | -0.3203 | 
+ RF  |  0.2057 | *-0.0298* |  0.1760 | *-0.0403* |  0.1357 | Radiatro Flow m<sup>3</sup>/s
+ RF  |  1.0000 | *-0.1447* |  0.8553 | *-0.1957* |  0.6596 | RF / Control
+
 
 ---
 
