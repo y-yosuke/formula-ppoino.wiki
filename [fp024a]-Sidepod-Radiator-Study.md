@@ -126,14 +126,17 @@ Coef. | Control | Diff | 20mm x 20mm | Diff | 10mm x 10mm | Remarks
  CoP  |  0.5453 |  *0.0008* |  0.5461 |  *0.0016* |  0.5476 | 
  L/D  | -0.4786 | *-0.0029* | -0.4815 |  *0.0005* | -0.4811 | 
 
-Sidepod B - No Radiator
-![fp024a_cfd_radiator_u-mag_sidepod-b_no-radiator](https://user-images.githubusercontent.com/3119480/37950071-40f5ea14-31d2-11e8-9661-3a236b8d35ad.png)
+Raditator Flow - U Magnitude
 
-Sidepod B - Radiator 20mm x 20mm Holes
-![fp024a_cfd_radiator_u-mag_sidepod-b_radiator-20mmx20mm-holes](https://user-images.githubusercontent.com/3119480/37950322-14b88898-31d3-11e8-8e84-133b01858cff.png)
+Sidepod Origin - No Radiator
+![fp024a_cfd_radiator_u-mag_sidepod-org_no-radiator](https://user-images.githubusercontent.com/3119480/37951881-f5bdc696-31d8-11e8-96eb-08e6563186e1.png)
 
-Sidepod B - Radiator 10mm x 10mm Holes
-![fp024a_cfd_radiator_u-mag_sidepod-b_radiator-10mmx10mm-holes](https://user-images.githubusercontent.com/3119480/37950321-14903f8c-31d3-11e8-8828-d84eb49997a3.png)
+Sidepod Origin - Radiator 20mm x 20mm Holes
+![fp024a_cfd_radiator_u-mag_sidepod-org_radiator-20mmx20mm-holes](https://user-images.githubusercontent.com/3119480/37951890-fc19a366-31d8-11e8-9057-86fbc01c8dde.png)
+
+Sidepod Origin - Radiator 10mm x 10mm Holes
+![fp024a_cfd_radiator_u-mag_sidepod-org_radiator-10mmx10mm-holes](https://user-images.githubusercontent.com/3119480/37951899-03bd379a-31d9-11e8-9f17-2f23e1b81fef.png)
+
 
 
 ---
