@@ -178,6 +178,16 @@ Coef. | Control | Sidepod C | Difference | Difference % | Remarks
 
 - Control : Radiator Holes 10mm x 10mm
 
+Radiator Flow - U Magnitude
+
+Sidepod Origin - Radiator 10mm x 10mm Holes
+![fp024a_cfd_radiator_u-mag_sidepod-org_radiator-10mmx10mm-holes](https://user-images.githubusercontent.com/3119480/37951899-03bd379a-31d9-11e8-9f17-2f23e1b81fef.png)
+
+Sidepod C
+![fp024a_cfd_radiator_u-mag_sidepod-c](https://user-images.githubusercontent.com/3119480/37950085-4363c4c4-31d2-11e8-9f3d-98495d83b582.png)
+
+
+
 ---
 
 ### Sidepod Radiator Outlet Louvers
@@ -229,22 +239,6 @@ Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver
  L/D | -0.4742 | -0.4570 |   -0.4681   | -0.4512 |  -0.4644   | -0.4559 | 
 
 
----
-
-
-
-### Radiator Duct D
-
-### Radiator Duct Turning Vanes
-
----
-
-## Summary
-
-
-
----
-
 Radiator Flow - U Magnitude
 
 Sidepod C
@@ -265,6 +259,15 @@ Sidepod C - Louver Lwr Bwd / Top Half
 Sidepod C - Louver Upr
 ![fp024a_cfd_radiator_u-mag_sidepod-c_louver-upr](https://user-images.githubusercontent.com/3119480/37950078-420c2b8e-31d2-11e8-9970-a10c0d9410e1.png)
 
+---
+
+### Radiator Duct D
+
+
+
+
+### Radiator Duct Turning Vanes
+
 Sidepod C - Radiator Duct D
 ![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d](https://user-images.githubusercontent.com/3119480/37950084-433e2aca-31d2-11e8-819f-ab544c46e62b.png)
 
@@ -284,4 +287,12 @@ Sidepod C - Radiator Duct D / Turning Vane - H-B
 ![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d_turning-vane-h-b](https://user-images.githubusercontent.com/3119480/37950080-4286bed0-31d2-11e8-82df-9c5578a2725d.png)
 
 
+
+---
+
+## Summary
+
+
+
+---
 
