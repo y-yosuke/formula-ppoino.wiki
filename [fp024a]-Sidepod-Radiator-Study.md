@@ -143,6 +143,12 @@ Sidepod Origin - Radiator 10mm x 10mm Holes
 
 ### Sidepod C / Radiator Duct C
 
+- Radiator Origin Size : 450mm x 300mm x 40mm
+- Radiator C Size : 450mm x 330mm x 40mm (10% Larger)
+
+
+
+
 Sidepod C & Radiator Duct C Difference GIF Images
 
 ![fp024a_cfd_sidepod-c-diff](https://user-images.githubusercontent.com/3119480/37872901-e5cd6180-304b-11e8-9c5f-3efadc42fc0b.gif)
