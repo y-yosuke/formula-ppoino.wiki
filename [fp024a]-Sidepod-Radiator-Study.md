@@ -126,6 +126,15 @@ Coef. | Control | Diff | 20mm x 20mm | Diff | 10mm x 10mm | Remarks
  CoP  |  0.5453 |  *0.0008* |  0.5461 |  *0.0016* |  0.5476 | 
  L/D  | -0.4786 | *-0.0029* | -0.4815 |  *0.0005* | -0.4811 | 
 
+Sidepod B - No Radiator
+![fp024a_cfd_radiator_u-mag_sidepod-b_no-radiator](https://user-images.githubusercontent.com/3119480/37950071-40f5ea14-31d2-11e8-9661-3a236b8d35ad.png)
+
+Sidepod B - Radiator 20mm x 20mm Holes
+![fp024a_cfd_radiator_u-mag_sidepod-b_radiator-20mmx20mm-holes](https://user-images.githubusercontent.com/3119480/37950322-14b88898-31d3-11e8-8e84-133b01858cff.png)
+
+Sidepod B - Radiator 10mm x 10mm Holes
+![fp024a_cfd_radiator_u-mag_sidepod-b_radiator-10mmx10mm-holes](https://user-images.githubusercontent.com/3119480/37950321-14903f8c-31d3-11e8-8828-d84eb49997a3.png)
+
 
 ---
 
@@ -228,3 +237,48 @@ Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver
 ---
 
 ## Summary
+
+
+
+---
+
+Radiator Flow - U Magnitude
+
+Sidepod C
+![fp024a_cfd_radiator_u-mag_sidepod-c](https://user-images.githubusercontent.com/3119480/37950085-4363c4c4-31d2-11e8-9f3d-98495d83b582.png)
+
+Sidepod C - Louver Lwr
+![fp024a_cfd_radiator_u-mag_sidepod-c_louver-lwr](https://user-images.githubusercontent.com/3119480/37950077-41e47454-31d2-11e8-89e3-149e0a2667eb.png)
+
+Sidepod C - Louver Lwr / Top Half
+![fp024a_cfd_radiator_u-mag_sidepod-c_louver-lwr_top-half](https://user-images.githubusercontent.com/3119480/37950076-41ba138a-31d2-11e8-9775-b1bbc94fe108.png)
+
+Sidepod C - Louver Lwr Bwd
+![fp024a_cfd_radiator_u-mag_sidepod-c_louver-lwr_bwd](https://user-images.githubusercontent.com/3119480/37950075-4191e9a0-31d2-11e8-91c1-a17eda1f920c.png)
+
+Sidepod C - Louver Lwr Bwd / Top Half
+![fp024a_cfd_radiator_u-mag_sidepod-c_louver-lwr_bwd_top-half](https://user-images.githubusercontent.com/3119480/37950074-416bfc72-31d2-11e8-9d0b-b8b90bc8cd9c.png)
+
+Sidepod C - Louver Upr
+![fp024a_cfd_radiator_u-mag_sidepod-c_louver-upr](https://user-images.githubusercontent.com/3119480/37950078-420c2b8e-31d2-11e8-9970-a10c0d9410e1.png)
+
+Sidepod C - Radiator Duct D
+![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d](https://user-images.githubusercontent.com/3119480/37950084-433e2aca-31d2-11e8-819f-ab544c46e62b.png)
+
+Sidepod C - Radiator Duct D / Turning Fillet
+![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d_turning-fillet](https://user-images.githubusercontent.com/3119480/37950079-42341964-31d2-11e8-9bee-b883fee033b2.png)
+
+Sidepod C - Radiator Duct D / Turning Vane - V
+![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d_turning-vane-v](https://user-images.githubusercontent.com/3119480/37950083-43072386-31d2-11e8-80ce-bd76429b7152.png)
+
+Sidepod C - Radiator Duct D / Turning Vane - V 2pcs
+![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d_turning-vane-v-2pcs](https://user-images.githubusercontent.com/3119480/37950082-42e10b10-31d2-11e8-88b5-5f6fed47bb23.png)
+
+Sidepod C - Radiator Duct D / Turning Vane - H
+![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d_turning-vane-h](https://user-images.githubusercontent.com/3119480/37950081-42b5b8a2-31d2-11e8-8dd9-5c45fc8e53f1.png)
+
+Sidepod C - Radiator Duct D / Turning Vane - H-B
+![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d_turning-vane-h-b](https://user-images.githubusercontent.com/3119480/37950080-4286bed0-31d2-11e8-82df-9c5578a2725d.png)
+
+
+
