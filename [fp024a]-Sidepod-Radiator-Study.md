@@ -287,15 +287,15 @@ Coef. | Duct C | Duct D | Difference | Difference % | Remarks
 
 Coefficients of Forces on Body Only (without Wheels)
 
-Coef.	|	Sidepod C	|	Sidepod C / Radiator Duct D	|	Difference	|	Difference %	|	Remarks
----	|	---	|	---	|	---	|	---	|	---
-Cm	|	0.0080	|	0.0080	|	-0.0001	|	-1.0	|	
-Cd	|	0.4537	|	0.4539	|	0.0002	|	0.0	|	
-Cl	|	-0.2151	|	-0.2149	|	0.0002	|	-0.1	|	
-Clf	|	-0.0995	|	-0.0995	|	0.0000	|	0.0	|	
-Clr	|	-0.1156	|	-0.1154	|	0.0002	|	-0.2	|	
-CoP	|	0.5374	|	0.5371	|	-0.0003	|	0.0	|	
-L/D	|	-0.4742	|	-0.4735	|	0.0007	|	-0.1	|	
+Coef. | Duct C | Duct D | Difference | Difference % | Remarks
+---   |	--- | --- | --- | --- | ---
+ Cm   |  0.0080 |  0.0080 | -0.0001 | -1.0 |	
+ Cd   |  0.4537 |  0.4539 |  0.0002 |  0.0 | 
+ Cl   | -0.2151 | -0.2149 |  0.0002 | -0.1 | 
+ Clf  | -0.0995 | -0.0995 |  0.0000 |  0.0 | 
+ Clr  | -0.1156 | -0.1154 |  0.0002 | -0.2 | 
+ CoP  |  0.5374 |  0.5371 | -0.0003 |  0.0 | 
+ L/D  | -0.4742 | -0.4735 |  0.0007 | -0.1 |  
 
 ---
 
