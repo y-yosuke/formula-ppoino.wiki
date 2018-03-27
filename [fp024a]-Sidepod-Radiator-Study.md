@@ -120,8 +120,8 @@ Coef. | Control | Diff | 20mm x 20mm | Diff | 10mm x 10mm | Remarks
 
 Coefficients of Forces on Body Only (without Wheels)
 
-Coef. | Control | Diff | 20mm x 20mm | Diff | 10mm x 10mm | Remarks
-:---  | :---: | :---: | :---: | :---: | :---: | ---
+Coef. | Control | *Difference* | 20mm x 20mm | *Difference* | 10mm x 10mm | Remarks
+:---  | ---: | ---: | ---: | ---: | ---: | ---
  Cm   |  0.0099 |  *0.0002* |  0.0101 |  *0.0003* |  0.0104 | 
  Cd   |  0.4545 |  *0.0002* |  0.4548 |  *0.0000* |  0.4548 | 
  Cl   | -0.2176 | *-0.0014* | -0.2190 |  *0.0002* | -0.2188 | 
