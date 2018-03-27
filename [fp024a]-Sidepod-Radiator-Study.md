@@ -269,6 +269,13 @@ Sidepod C - Louver Upr
 
 ### Radiator Duct D
 
+Radiator Flow - U Magnitude
+
+Sidepod C - Radiatro Duct C
+![fp024a_cfd_radiator_u-mag_sidepod-c](https://user-images.githubusercontent.com/3119480/37950085-4363c4c4-31d2-11e8-9f3d-98495d83b582.png)
+
+Sidepod C - Radiator Duct D
+![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d](https://user-images.githubusercontent.com/3119480/37950084-433e2aca-31d2-11e8-819f-ab544c46e62b.png)
 
 
 
@@ -306,22 +313,24 @@ Coef. | Control | V Fillet | V 1pc | V 2pcs | H | H Type-B | Remarks
 
 ---
 
+Radiator Flow - U Magnitude
+
 Sidepod C - Radiator Duct D
 ![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d](https://user-images.githubusercontent.com/3119480/37950084-433e2aca-31d2-11e8-819f-ab544c46e62b.png)
 
-Sidepod C - Radiator Duct D / Turning Fillet
+Sidepod C - Radiator Duct D / Vertical Turning Fillet
 ![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d_turning-fillet](https://user-images.githubusercontent.com/3119480/37950079-42341964-31d2-11e8-9bee-b883fee033b2.png)
 
-Sidepod C - Radiator Duct D / Turning Vane - V
+Sidepod C - Radiator Duct D / Turning Vane - Vertical
 ![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d_turning-vane-v](https://user-images.githubusercontent.com/3119480/37950083-43072386-31d2-11e8-80ce-bd76429b7152.png)
 
-Sidepod C - Radiator Duct D / Turning Vane - V 2pcs
+Sidepod C - Radiator Duct D / Turning Vane - Vertical 2pcs
 ![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d_turning-vane-v-2pcs](https://user-images.githubusercontent.com/3119480/37950082-42e10b10-31d2-11e8-88b5-5f6fed47bb23.png)
 
-Sidepod C - Radiator Duct D / Turning Vane - H
+Sidepod C - Radiator Duct D / Turning Vane - Horizontal
 ![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d_turning-vane-h](https://user-images.githubusercontent.com/3119480/37950081-42b5b8a2-31d2-11e8-8dd9-5c45fc8e53f1.png)
 
-Sidepod C - Radiator Duct D / Turning Vane - H-B
+Sidepod C - Radiator Duct D / Turning Vane - Horizontal B
 ![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d_turning-vane-h-b](https://user-images.githubusercontent.com/3119480/37950080-4286bed0-31d2-11e8-82df-9c5578a2725d.png)
 
 
