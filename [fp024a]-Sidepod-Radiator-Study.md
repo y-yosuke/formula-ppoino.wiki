@@ -107,7 +107,7 @@ Radiator Model - 10mm x 10mm Holes
 Coefficients of Forces on Body and Wheels
 
 Coef. | Control | Diff | 20mm x 20mm | Diff | 10mm x 10mm | Remarks
-:--- | ---: | ---: | ---: | ---: | ---: | ---
+:--- | --- | --- | --- | --- | --- | ---
  Cm  |  0.0352 |  *0.0001* |  0.0353 |  *0.0003* |  0.0356 | 
  Cd  |  0.5637 |  *0.0001* |  0.5637 |  *0.0000* |  0.5638 | 
  Cl  | -0.1795 | *-0.0014* | -0.1810 |  *0.0004* | -0.1806 | 
@@ -121,7 +121,7 @@ Coef. | Control | Diff | 20mm x 20mm | Diff | 10mm x 10mm | Remarks
 Coefficients of Forces on Body Only (without Wheels)
 
 Coef. | Control | Diff | 20mm x 20mm | Diff | 10mm x 10mm | Remarks
-:---  | ---: | ---: | ---: | ---: | ---: | ---
+:---  | --- | --- | --- | --- | --- | ---
  Cm   |  0.0099 |  *0.0002* |  0.0101 |  *0.0003* |  0.0104 | 
  Cd   |  0.4545 |  *0.0002* |  0.4548 |  *0.0000* |  0.4548 | 
  Cl   | -0.2176 | *-0.0014* | -0.2190 |  *0.0002* | -0.2188 | 
