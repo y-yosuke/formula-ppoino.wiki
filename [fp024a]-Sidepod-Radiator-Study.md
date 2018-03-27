@@ -176,7 +176,7 @@ Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver
  Clr      | -0.1219 |   -0.1173   | **-0.1201** |  -0.1149   |  -0.1185   | -0.1159 |
  CoP      |  0.6888 |    0.6891   |    0.6883   |   0.6867   |   0.6860   |  0.6835 |
  L/D      | -0.3143 |   -0.3019   |   -0.3098   |  -0.2972   |  -0.3069   | -0.3008 |
- RF m^3/s |  0.1551 |  **0.2319** |    0.1939   |   0.2056   |   0.1857   |  0.2133 | Radiator Flow 
+ RF m<sup>3</sup>/s |  0.1551 |  **0.2319** |    0.1939   |   0.2056   |   0.1857   |  0.2133 | Radiator Flow 
  RF %     |   100.0 |   **149.6** |     125.1   |    132.6   |    119.8   |   137.6 | RF / Control-RF
 
 Coefficients of Forces on Body Only (without Wheels)
