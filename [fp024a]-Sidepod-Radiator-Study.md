@@ -279,7 +279,7 @@ Sidepod C - Louver Upr
 Coefficients of Forces on Body and Wheels
 
 Coef. | Radiator Duct D | V Fillet | V 1pc | V 2pcs | H | H Type-B | Remarks
-:---: | ---: | ---: | ---: | ---: | ---: | ---: | ---
+:---  | --- | --- | --- | --- | --- | --- | ---
  Cm   |  0.0334 |  0.0333 |  0.0332 |  0.0333 |  0.0332 |  0.0330 | 
  Cd   |	 0.5634 |  0.5624 |  0.5633 |  0.5631 |  0.5630 |  0.5625 | 
  Cl   | -0.1770 | -0.1771 | -0.1767 | -0.1768 | -0.1762 | -0.1756 | 
