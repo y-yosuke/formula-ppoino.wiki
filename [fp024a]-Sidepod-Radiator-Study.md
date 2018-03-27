@@ -117,7 +117,7 @@ Coef. | Control | *Difference* | 20mm x 20mm | *Difference* | 10mm x 10mm | Rema
  Clr | -0.1249 | *-0.0008* | -0.1258 | *-0.0002* | -0.1259 | 
  CoP |  0.6959 | *-0.0009* |  0.6950 |  *0.0022* |  0.6973 | 
  L/D | -0.3185 | *-0.0025* | -0.3210 |  *0.0007* | -0.3203 | 
- RF  |  0.2057 | *-0.0298* |  0.1760 | *-0.0403* |  0.1357 | Radiatro Flow m<sup>3</sup>/s
+ RF  |  0.2057 | *-0.0298* |  0.1760 | *-0.0403* |  0.1357 | Radiator Flow m<sup>3</sup>/s
  RF  |  1.0000 | *-0.1447* |  0.8553 | *-0.1957* |  0.6596 | RF / Control
 
 Coefficients of Forces on Body Only (without Wheels)
@@ -178,7 +178,7 @@ Coef. | Control	| Sidepod C | Difference | Difference %	| Remarks
   Clr | -0.1259 |   -0.1219 | **0.0040** |     **-3.2** | 
   CoP |  0.6973 |    0.6888 |  -0.0085   |       -0.8   | 
   L/D | -0.3203 |   -0.3143 |   0.0060   |       -1.9   | 
-  RF  |  0.1357 |    0.1551 |   0.0194   |     **14.3** | Radiator Flow m^3/s
+  RF  |  0.1357 |    0.1551 |   0.0194   |     **14.3** | Radiator Flow m<sup>3</sup>/s
 
 Coefficients of Forces on Body Only (without Wheels)
 
@@ -293,7 +293,7 @@ Coef. | Duct C | Duct D | Difference | Difference % | Remarks
  Clr  | -0.1219 | -0.1219 |  0.0001 | -0.1 | 
  CoP  |  0.6888 |  0.6886 | -0.0002 |  0.0 | 
  L/D  | -0.3143 | -0.3141 |  0.0002 | -0.1 | 
- RF   |  0.1551 |  0.1572 |  0.0021 |  1.4 | Radiator Flow m^3/s
+ RF   |  0.1551 |  0.1572 |  0.0021 |  1.4 | Radiator Flow m<sup>3</sup>/s
 
 Coefficients of Forces on Body Only (without Wheels)
 
@@ -334,7 +334,7 @@ Coef. | Control | V Fillet | V 1pc | V 2pcs | H | H-B | Remarks
  Clr  | -0.1219 | -0.1218 | -0.1216 | -0.1217 | -0.1213 | -0.1208 | 
  CoP  |  0.6886 |  0.6880 |  0.6879 |  0.6881 |  0.6886	|  0.6878 | 
  L/D  | -0.3141	| -0.3148 | -0.3137 | -0.3140 | -0.3129 | -0.3122 | 
- RF   |  0.1572 |  0.1566 |  0.1589 |  0.1591 |  0.1602 |  0.1616 | Radiator Flow m^3/s
+ RF   |  0.1572 |  0.1566 |  0.1589 |  0.1591 |  0.1602 |  0.1616 | Radiator Flow m<sup>3</sup>/s
  RF   |  1.0000 |  0.9967 |  1.0111 |  1.0120 |  1.0192 |  1.0285 | RF / Control
 
 Coefficients of Forces on Body Only (without Wheels)
