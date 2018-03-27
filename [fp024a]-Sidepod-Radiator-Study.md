@@ -130,6 +130,8 @@ Coef. | Control | Diff | 20mm x 20mm | Diff | 10mm x 10mm | Remarks
  CoP  |  0.5453 |  *0.0008* |  0.5461 |  *0.0016* |  0.5476 | 
  L/D  | -0.4786 | *-0.0029* | -0.4815 |  *0.0005* | -0.4811 | 
 
+- Control : Model with Updates (No Radiator Model)
+
 ---
 
 Raditator Flow - U Magnitude
