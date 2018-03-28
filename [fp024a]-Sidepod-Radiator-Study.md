@@ -270,6 +270,13 @@ Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver
  CoP |  0.5374 |  0.5330 |    0.5354   |  0.5291 |   0.5326   |  0.5282 | 
  L/D | -0.4742 | -0.4570 |   -0.4681   | -0.4512 |  -0.4644   | -0.4559 | 
 
+---
+
+Sidepod C - Louvers / Pressure Capture Images
+
+![fp024a_cfd_sidepod-c_louvers_pressure_left-view](https://user-images.githubusercontent.com/3119480/38012389-455600c4-329c-11e8-9301-020d7b3eedd2.png)
+
+![fp024a_cfd_sidepod-c_louvers_pressure_radiator-sectional_top-view](https://user-images.githubusercontent.com/3119480/38012391-45816fca-329c-11e8-9d1a-dc08f7f90689.png)
 
 Radiator Flow - U Magnitude
 
