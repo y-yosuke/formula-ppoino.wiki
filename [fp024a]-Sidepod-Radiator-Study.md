@@ -272,6 +272,12 @@ Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver
 
 ---
 
+- "Louver Lwr" is the best for the radiator flow increase
+- "Louver Lwr / Top Half" is the least decrease of Clr
+
+
+---
+
 Sidepod C - Louvers / Pressure - Left View
 
 ![fp024a_cfd_sidepod-c_louvers_pressure_left-view](https://user-images.githubusercontent.com/3119480/38012389-455600c4-329c-11e8-9301-020d7b3eedd2.png)
