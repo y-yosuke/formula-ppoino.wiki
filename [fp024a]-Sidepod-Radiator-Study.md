@@ -272,13 +272,15 @@ Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver
 
 ---
 
-Sidepod C - Louvers / Pressure Capture Images
+Sidepod C - Louvers / Pressure - Left View
 
 ![fp024a_cfd_sidepod-c_louvers_pressure_left-view](https://user-images.githubusercontent.com/3119480/38012389-455600c4-329c-11e8-9301-020d7b3eedd2.png)
 
+Sidepod C - Louvers / Pressure - Sectional Top View
+
 ![fp024a_cfd_sidepod-c_louvers_pressure_radiator-sectional_top-view](https://user-images.githubusercontent.com/3119480/38012391-45816fca-329c-11e8-9d1a-dc08f7f90689.png)
 
-Sidepod C - Louvers / U Magnitude at Z=220mm Capture Image
+Sidepod C - Louvers / U Magnitude at Z=220mm
 
 ![fp024a_cfd_sidepod-c_louvers_u-mag_z220_top-view](https://user-images.githubusercontent.com/3119480/38016178-2d96a47c-32a9-11e8-91b9-0f920307b7e8.png)
 
