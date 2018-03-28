@@ -208,6 +208,10 @@ Sidepod C
 
 ### Sidepod Radiator Outlet Louvers
 
+Sidepod C - Pressure / Left View
+![fp024a_cfd_sidepod-c_pressure_left-view](https://user-images.githubusercontent.com/3119480/38008920-7903dfe6-328c-11e8-97a2-066392e71a09.png)
+
+
 Sidepod C - Louvers
 ![fp024a_cfd_sidepod-c_louvers](https://user-images.githubusercontent.com/3119480/37889310-a0e74f66-3106-11e8-86b5-70c0628e0c25.gif)
 
