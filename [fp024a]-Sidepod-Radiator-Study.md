@@ -86,7 +86,7 @@ Although the rear downforce is decreasing, since it is a model which the car des
 
 I tried to set porous media as a radiator simulation model,
 but I failed to make 'cellZone' for porous media in my project.
-So I made simple square holes for the radiator simulation model.
+So I made simple square holes as a radiator model.
 
 - Radiator Model : 20mm x 20mm Square Holes 
   - 14 x 9 = 126 Holes / 30mm Pitch / Depth 35mm
@@ -141,7 +141,10 @@ Coef. | Control | *Difference* | 20mm x 20mm | *Difference* | 10mm x 10mm | Rema
 ---
 
 - The drags are almost the same in these cases
-- Clr
+- The difference of downforces between "20mm x 20mm" and "10mm x 10mm" is 
+  smaller than that between "Control" and "20mm x 20mm".
+- As the hole size decreases, the radiator flow decreases.
+
 
 ---
 
