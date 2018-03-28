@@ -275,7 +275,7 @@ Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver
 - The drags are almost the same in these cases
 - "Louver Lwr" is the best for the radiator flow increase
 - "Louver Lwr / Top Half" is the least decrease of Clf, Clr and Cl
-- "Louver Lwr Bwd", "Louver Lwr Bwd / Top Half" and "Louver Upr" are less effective devices for the radiator flow increase than "Louver Lwr" and "Louver Lwr / Top Half"
+- "Louver Lwr Bwd", "Louver Lwr Bwd / Top Half" and "Louver Upr" are less efficient for the radiator flow increase than "Louver Lwr" and "Louver Lwr / Top Half"
 
 ---
 
