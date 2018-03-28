@@ -140,10 +140,11 @@ Coef. | Control | *Difference* | 20mm x 20mm | *Difference* | 10mm x 10mm | Rema
 
 ---
 
+- As the size of holes decreases, the radiator flow decreases.
 - The drags are almost the same in these cases
 - The difference of downforces between "20mm x 20mm" and "10mm x 10mm" is 
-  smaller than that between "Control" and "20mm x 20mm".
-- As the hole size decreases, the radiator flow decreases.
+  slightly smaller than that between "Control" and "20mm x 20mm".
+
 
 
 ---
