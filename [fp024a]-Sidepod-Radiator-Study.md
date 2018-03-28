@@ -208,9 +208,21 @@ Sidepod C
 
 ### Sidepod Radiator Outlet Louvers
 
+In order to increase the radiator flow, 
+I tried several outlets on Sidepod C.
+
+Some low pressure areas are found on the side wall of Sidepod C aft of the radiator as below.
+
 Sidepod C - Pressure / Left View
 ![fp024a_cfd_sidepod-c_pressure_left-view](https://user-images.githubusercontent.com/3119480/38008920-7903dfe6-328c-11e8-97a2-066392e71a09.png)
 
+I designed 5 outlet louvers on the side wall as followings.
+
+1. Louver Lower
+1. Louver Lower / Top Half
+1. Louver Lower Backward
+1. Louver Lower Backward / Top Half
+1. Louver Upper
 
 Sidepod C - Louvers
 ![fp024a_cfd_sidepod-c_louvers](https://user-images.githubusercontent.com/3119480/37889310-a0e74f66-3106-11e8-86b5-70c0628e0c25.gif)
