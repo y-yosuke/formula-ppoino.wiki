@@ -249,9 +249,9 @@ Coefficients of Forces on Body and Wheels
 Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver Lwr Bwd / Top Half | Louver Upr | Remarks
 :--- | --- | --- | --- | --- | --- | --- | ---
  Cm  |  0.0334 |    0.0322   |    0.0329   |   0.0312   |   0.0321   |  0.0311 | 
- Cd  |  0.5632 |    0.5636   |  **0.5631** | **0.5628** | **0.5628** |  0.5637 | 
+ Cd  |  0.5632 |    0.5636   |    0.5631   |   0.5628   |   0.5628   |  0.5637 | 
  Cl  | -0.1770 |   -0.1702   | **-0.1745** |  -0.1673   |  -0.1727   | -0.1696 | 
- Clf | -0.0551 |   -0.0529   |   -0.0544   |  -0.0524   |  -0.0542   | -0.0537 |
+ Clf | -0.0551 |   -0.0529   | **-0.0544** |  -0.0524   |  -0.0542   | -0.0537 |
  Clr | -0.1219 |   -0.1173   | **-0.1201** |  -0.1149   |  -0.1185   | -0.1159 |
  CoP |  0.6888 |    0.6891   |    0.6883   |   0.6867   |   0.6860   |  0.6835 |
  L/D | -0.3143 |   -0.3019   |   -0.3098   |  -0.2972   |  -0.3069   | -0.3008 |
@@ -263,18 +263,19 @@ Coefficients of Forces on Body Only (without Wheels)
 Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver Lwr Bwd / Top Half | Louver Upr | Remarks
 :--- | --- | --- | --- | --- | --- | --- | ---
  Cm  |  0.0080 |  0.0069 |    0.0075   |  0.0060 |   0.0069   |  0.0059 | 
- Cd  |  0.4537 |  0.4557 |  **0.4542** |  0.4550 | **0.4541** |  0.4555 | 
+ Cd  |  0.4537 |  0.4557 |    0.4542   |  0.4550 |   0.4541   |  0.4555 | 
  Cl  | -0.2151 | -0.2083 | **-0.2126** | -0.2053 |  -0.2109   | -0.2077 | 
- Clf | -0.0995 | -0.0973 |   -0.0988   | -0.0967 |  -0.0986   | -0.0980 | 
+ Clf | -0.0995 | -0.0973 | **-0.0988** | -0.0967 |  -0.0986   | -0.0980 | 
  Clr | -0.1156 | -0.1110 | **-0.1138** | -0.1086 |  -0.1123   | -0.1097 | 
  CoP |  0.5374 |  0.5330 |    0.5354   |  0.5291 |   0.5326   |  0.5282 | 
  L/D | -0.4742 | -0.4570 |   -0.4681   | -0.4512 |  -0.4644   | -0.4559 | 
 
 ---
 
+- The drags are almost the same in these cases
 - "Louver Lwr" is the best for the radiator flow increase
-- "Louver Lwr / Top Half" is the least decrease of Clr
-
+- "Louver Lwr / Top Half" is the least decrease of Clf, Clr and Cl
+- "Louver Lwr Bwd", "Louver Lwr Bwd / Top Half" and "Louver Upr" are less effective devices for the radiator flow increase than "Louver Lwr" and "Louver Lwr / Top Half"
 
 ---
 
