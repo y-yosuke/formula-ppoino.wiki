@@ -136,6 +136,10 @@ Coef. | Control | *Difference* | 20mm x 20mm | *Difference* | 10mm x 10mm | Rema
 
 ---
 
+- 10
+
+---
+
 Raditator Flow - U Magnitude
 
 Sidepod Origin - No Radiator
