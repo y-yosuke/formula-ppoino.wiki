@@ -280,6 +280,12 @@ Sidepod C - Louver Upr
 ### Radiator Duct D
 
 
+Radiator Duct C
+![fp024a_cfd_radiator-duct-c](https://user-images.githubusercontent.com/3119480/38007408-416719c0-3284-11e8-84cd-952f187a88ac.png)
+
+Radiator Duct D
+![fp024a_cfd_radiator-duct-d](https://user-images.githubusercontent.com/3119480/38007409-418ffac0-3284-11e8-931e-b1bef07d64eb.png)
+
 ---
 
 Coefficients of Forces on Body and Wheels
