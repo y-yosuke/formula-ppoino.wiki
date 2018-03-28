@@ -209,6 +209,12 @@ Coef. | Control | Sidepod C | Difference | Difference % | Remarks
 
 - Control : Radiator Holes 10mm x 10mm
 
+---
+
+
+
+---
+
 Radiator Flow - U Magnitude
 
 Sidepod Origin - Radiator 10mm x 10mm Holes
