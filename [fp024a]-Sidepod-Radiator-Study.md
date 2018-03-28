@@ -140,7 +140,8 @@ Coef. | Control | *Difference* | 20mm x 20mm | *Difference* | 10mm x 10mm | Rema
 
 ---
 
-- 10
+- The drags are almost the same in these cases
+- Clr
 
 ---
 
@@ -209,7 +210,6 @@ Sidepod Origin - Radiator 10mm x 10mm Holes
 
 Sidepod C
 ![fp024a_cfd_radiator_u-mag_sidepod-c](https://user-images.githubusercontent.com/3119480/37950085-4363c4c4-31d2-11e8-9f3d-98495d83b582.png)
-
 
 
 ---
