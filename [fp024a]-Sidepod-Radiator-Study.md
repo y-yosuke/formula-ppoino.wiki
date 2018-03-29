@@ -228,7 +228,7 @@ Coef. | Control | Sidepod C | Difference | Difference % | Remarks
 
 - Rear downforce decreases about 3.5%
 - Front downforce is almost the same or slightly increases
-- Drag is almost the same
+- Drag is almost the same or slightly decreases
 - Radiator Flow increases around 14.3%
   - This is a larger increase than the increase of the radiator hole areas.
 
