@@ -189,13 +189,13 @@ Differences of Sidepod C & Radiator Duct C from the origin
 - Radiator Model for CFD : 10mm x 10mm Square Holes
   - Origin
     - 28 x 18 = 560 Holes / 15mm Pitch / Depth 35mm
-    - Duct Area = 120523.294 (+/- 0.00023) mm<sup>2</sup>
-    - Not Hole Area = 70123.2943 (+/- 0.00023) mm<sup>2</sup>
+    - Duct Area = 120523.294 mm<sup>2</sup>
+    - Not Hole Area = 70123.2943 mm<sup>2</sup>
     - Opening 41.8% : (120523.294-70123.2943)/120523.294 = 0.41817642073
   - Duct C
     - 28 x 20 = 504 Holes / 15mm Pitch / Depth 35mm (11% Larger than Origin)
-    - Duct Area = 133471.58 (+/- 0.00011) mm<sup>2</sup>
-    - Not Hole Area = 77471.5805 (+/- 0.00011) mm<sup>2</sup>
+    - Duct Area = 133471.58 mm<sup>2</sup>
+    - Not Hole Area = 77471.5805 mm<sup>2</sup>
     - Opening 42.0% : (133471.58-77471.5805)/133471.58 = 0.41956497031
 
 ---
