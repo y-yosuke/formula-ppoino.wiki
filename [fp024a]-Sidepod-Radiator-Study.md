@@ -512,6 +512,6 @@ Sidepod C - Radiator Duct D / Turning Vane - Horizontal B
     - It is necessary to adopt efficient outlets according to the required cooling capacity
 - Radiator Duct Modifications
   - The modifications of the radiator ducts increased the radiator flow around 3% at the maximum, but they are much smaller than the increases by the sidepod outlets
-    - For improving the radiator flow, it is more effective to install aerodynamically efficient outlets
+    - For increasing the radiator flow, it is more effective to install aerodynamically efficient outlets
   - The modifications of the radiator ducts improved the radiator flow distributions.
     - There is a possibility that the cooling capacity can be improved more with some radiator duct modifications according to the flow path of the radiator coolant
