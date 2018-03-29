@@ -318,7 +318,7 @@ Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver
 - Drags are almost the same in these cases
 - "Louver Lwr" is the best for Radiator Flow increase
 - "Louver Lwr / Top Half" is the least decrease of Clf, Clr and Cl
-- "Louver Lwr Bwd", "Louver Lwr Bwd / Top Half" and "Louver Upr" are less efficient for Radiator Flow increase than "Louver Lwr" and "Louver Lwr / Top Half"
+- "Louver Lwr" and "Louver Lwr / Top Half" are efficient
 
 ---
 
@@ -503,3 +503,9 @@ Sidepod C - Radiator Duct D / Turning Vane - Horizontal B
 
 # Summary
 
+- The rear suspension openings decreased the rear downforce significantly.
+- The radiator flow increased around 50% at the maximum with sidepod outlets.
+  - The sidepod outlets decreased the downforces at the maximum around 6.0%.
+- "Louver Lwr" and "Louver Lwr / Top Half" are efficient.
+  - It is necessary to adopt efficient outlets according to the required cooling capacity.
+- 
