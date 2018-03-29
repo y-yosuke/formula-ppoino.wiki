@@ -162,13 +162,16 @@ Sidepod Origin - Radiator 20mm x 20mm Holes
 Sidepod Origin - Radiator 10mm x 10mm Holes
 ![fp024a_cfd_radiator_u-mag_sidepod-org_radiator-10mmx10mm-holes](https://user-images.githubusercontent.com/3119480/37951899-03bd379a-31d9-11e8-9f17-2f23e1b81fef.png)
 
-
-
 ---
+
 
 ## Sidepod C / Radiator Duct C
 
+The designs of the sidepod and the radiator duct were modified for some reasons as followings.
 
+- Exterior Design Modification
+- Larger Radiators
+- Larger Outlet
 
 ---
 
