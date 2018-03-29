@@ -503,9 +503,14 @@ Sidepod C - Radiator Duct D / Turning Vane - Horizontal B
 
 # Summary
 
-- The rear suspension openings decreased the rear downforce significantly.
-- The radiator flow increased around 50% at the maximum with sidepod outlets.
-  - The sidepod outlets decreased the downforces at the maximum around 6.0%.
-- "Louver Lwr" and "Louver Lwr / Top Half" are efficient.
-  - It is necessary to adopt efficient outlets according to the required cooling capacity.
-- 
+- Model with Updates
+  - The rear suspension openings decreased the rear downforce significantly
+- Sidepod Outlets
+  - The radiator flow increased around 50% at the maximum
+    - The sidepod outlets decreased the downforces at the maximum around 6%
+  - "Louver Lwr" and "Louver Lwr / Top Half" are efficient
+    - It is necessary to adopt efficient outlets according to the required cooling capacity
+- Radiator Duct Modifications
+  - The modifications of the radiator ducts increased the radiator flow around 3% at the maximum, but they are much smaller than the increases by the sidepod outlets
+  - The modifications of the radiator ducts improved the radiator flow distributions.
+    - Depending on the flow path of the radiator coolant, there is a possibility that the cooling capacity can be improved more by modifying the radiator duct
