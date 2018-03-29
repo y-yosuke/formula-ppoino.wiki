@@ -391,6 +391,11 @@ Coef. | Duct C | Duct D | Difference | Difference % | Remarks
 
 ---
 
+- Downforces and Drag are the same
+- Radiator Flow increases around 1.4%
+
+---
+
 Radiator Flow - U Magnitude
 
 Sidepod C - Radiatro Duct C
