@@ -23,7 +23,8 @@ This study is based on simulations as below.
   - Radiator Duct Turning Vanes
 - Summary
 
----
+<br>
+<br>
 
 ---
 
@@ -412,6 +413,10 @@ Sidepod C - Radiator Duct D
 
 ## Radiator Duct Turning Vanes
 
+Radiator Duct Turning Vanes were tested for improving the distribution of Radiator Flow.
+
+
+
 ---
 
 Coefficients of Forces on Body and Wheels
@@ -441,6 +446,9 @@ Coef. | Control | V Fillet | V 1pc | V 2pcs | H | H-B | Remarks
  L/D  | -0.4735 | -0.4748 | -0.4728 | -0.4734 | -0.4725 | -0.4713 | 
 
 - Control : Radiator Duct D
+
+---
+
 
 ---
 
