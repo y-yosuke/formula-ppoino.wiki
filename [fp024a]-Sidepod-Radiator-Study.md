@@ -395,9 +395,8 @@ Coef. | Duct C | Duct D | Difference | Difference % | Remarks
 
 - Downforces and Drag are the same
 - Radiator Flow increases around 1.4%
+  - Less effective than the improvements by Outlet Louvers
 - Radiator Flow Distribution seems to be improving slightly as shown below
-
-
 
 ---
 
