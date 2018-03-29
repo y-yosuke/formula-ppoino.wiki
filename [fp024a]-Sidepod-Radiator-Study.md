@@ -191,8 +191,9 @@ Sidepod Origin - Radiator 10mm x 10mm Holes
     - Not Hole Area = 77471.5805 (+/- 0.00011) mm<sup>2</sup>
     - Opening 42.0% : (133471.58-77471.5805)/133471.58 = 0.41956497031
 
+---
 
-Sidepod C & Radiator Duct C Difference GIF Images
+Differences of Sidepod C & Radiator Duct C from the origin
 
 ![fp024a_cfd_sidepod-c-diff](https://user-images.githubusercontent.com/3119480/37872901-e5cd6180-304b-11e8-9c5f-3efadc42fc0b.gif)
 
