@@ -417,7 +417,7 @@ Sidepod C - Radiator Duct D
 
 Radiator Duct Turning Vanes were tested for improving the distribution of Radiator Flow.
 
-Turning Fillet
+Vertical Fillet
 ![fp024a_cfd_radiator-duct_turning-fillet](https://user-images.githubusercontent.com/3119480/38074990-b5bc42b8-336b-11e8-8443-321a50617d29.png)
 
 Turning Vane - Vertical
