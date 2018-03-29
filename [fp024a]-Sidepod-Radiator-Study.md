@@ -315,10 +315,10 @@ Coef. | Sidepod C | Louver Lwr | Louver Lwr / Top Half | Louver Lwr Bwd | Louver
 
 ---
 
-- The drags are almost the same in these cases
-- "Louver Lwr" is the best for the radiator flow increase
+- Drags are almost the same in these cases
+- "Louver Lwr" is the best for Radiator Flow increase
 - "Louver Lwr / Top Half" is the least decrease of Clf, Clr and Cl
-- "Louver Lwr Bwd", "Louver Lwr Bwd / Top Half" and "Louver Upr" are less efficient for the radiator flow increase than "Louver Lwr" and "Louver Lwr / Top Half"
+- "Louver Lwr Bwd", "Louver Lwr Bwd / Top Half" and "Louver Upr" are less efficient for Radiator Flow increase than "Louver Lwr" and "Louver Lwr / Top Half"
 
 ---
 
@@ -469,6 +469,11 @@ Coef. | Control | V Fillet | V 1pc | V 2pcs | H | H-B | Remarks
 
 ---
 
+- Drags and Downforces of Vertical Fillet and Vertical Turning Vanes are the same with Control
+- Rear Downforce decreases slightly in the case of Horizontal Turning Vanes
+- Radiator Flow increases 2.9% at the maximum in "Truning Vane - Horizontal B"
+  - Less effective than the improvements by Outlet Louvers
+- 
 
 ---
 
