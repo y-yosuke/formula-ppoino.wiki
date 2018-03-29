@@ -88,7 +88,7 @@ Although the rear downforce is decreasing, since it is a model which the car des
 
 I tried to set porous media as a radiator simulation model,
 but I failed to make 'cellZone' for porous media in my project.
-So I made simple square holes as a radiator model.
+So I made simple radiator models with many square holes.
 
 - Radiator Model : 20mm x 20mm Square Holes 
   - 14 x 9 = 126 Holes / 30mm Pitch / Depth 35mm
