@@ -170,6 +170,13 @@ Sidepod Origin - Radiator 10mm x 10mm Holes
 
 
 
+---
+
+Differences of Sidepod C & Radiator Duct C from the origin
+
+![fp024a_cfd_sidepod-c-diff](https://user-images.githubusercontent.com/3119480/37872901-e5cd6180-304b-11e8-9c5f-3efadc42fc0b.gif)
+
+![fp024a_cfd_radiator-c-diff](https://user-images.githubusercontent.com/3119480/37872900-e59d58d2-304b-11e8-8715-01a28353b87d.gif)
 
 - The rear end of "Sidepod C" is about 27.5mm higher than that of the original sidepod.
 - The rear end outlet of "Sidepod C" is about 40% larger than that of the original sidepod.
@@ -190,14 +197,6 @@ Sidepod Origin - Radiator 10mm x 10mm Holes
     - Duct Area = 133471.58 (+/- 0.00011) mm<sup>2</sup>
     - Not Hole Area = 77471.5805 (+/- 0.00011) mm<sup>2</sup>
     - Opening 42.0% : (133471.58-77471.5805)/133471.58 = 0.41956497031
-
----
-
-Differences of Sidepod C & Radiator Duct C from the origin
-
-![fp024a_cfd_sidepod-c-diff](https://user-images.githubusercontent.com/3119480/37872901-e5cd6180-304b-11e8-9c5f-3efadc42fc0b.gif)
-
-![fp024a_cfd_radiator-c-diff](https://user-images.githubusercontent.com/3119480/37872900-e59d58d2-304b-11e8-8715-01a28353b87d.gif)
 
 ---
 
