@@ -361,8 +361,8 @@ Sidepod C - Louver Upr
 
 ## Radiator Duct D
 
-Radiator Duct D was tested for improving the distribution of radiator flow
-with modifying a shape of radiator duct outer wall.
+Radiator Duct D was tested for improving the distribution of the radiator flow.
+A shape of radiator duct outer wall is modified in "Radiator Duct D" as shown below.
 
 Radiator Duct C
 ![fp024a_cfd_radiator-duct-c](https://user-images.githubusercontent.com/3119480/38007408-416719c0-3284-11e8-84cd-952f187a88ac.png)
