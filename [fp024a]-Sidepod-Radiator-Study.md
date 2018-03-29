@@ -1,5 +1,4 @@
-fp024a - Sidepod / Radiator Study
----
+# fp024a - Sidepod / Radiator Study
 
 - SimScale Project Page of "**fp-024a - Sidepod / Radiator**"
   - https://www.simscale.com/projects/yosukegb4/fp-023d_-_rear_bodywork/
@@ -28,9 +27,9 @@ This study is based on simulations as below.
 
 ---
 
-## Simulations
+# Simulations
 
-### Model with Updates
+## Model with Updates
 
 I rebuilt a CFD model with mechanical design updates.
 The bodyworks are basically the same with the former model in fp-023d simulation.
@@ -83,7 +82,7 @@ Although the rear downforce is decreasing, since it is a model which the car des
 
 ---
 
-### Radiator Models
+## Radiator Models
 
 I tried to set porous media as a radiator simulation model,
 but I failed to make 'cellZone' for porous media in my project.
@@ -167,7 +166,7 @@ Sidepod Origin - Radiator 10mm x 10mm Holes
 
 ---
 
-### Sidepod C / Radiator Duct C
+## Sidepod C / Radiator Duct C
 
 - Radiator Origin Size : 450mm x 300mm x 40mm
 - Radiator C Size : 450mm x 330mm x 40mm (10% Larger)
@@ -227,7 +226,7 @@ Sidepod C
 
 ---
 
-### Sidepod Radiator Outlet Louvers
+## Sidepod Radiator Outlet Louvers
 
 In order to increase the radiator flow, 
 I tried several outlets on Sidepod C.
@@ -335,7 +334,7 @@ Sidepod C - Louver Upr
 
 ---
 
-### Radiator Duct D
+## Radiator Duct D
 
 
 Radiator Duct C
@@ -383,7 +382,7 @@ Sidepod C - Radiator Duct D
 
 ---
 
-### Radiator Duct Turning Vanes
+## Radiator Duct Turning Vanes
 
 ---
 
@@ -441,7 +440,7 @@ Sidepod C - Radiator Duct D / Turning Vane - Horizontal B
 
 ---
 
-## Summary
+# Summary
 
 
 
