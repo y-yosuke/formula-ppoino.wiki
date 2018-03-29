@@ -179,11 +179,11 @@ Differences of Sidepod C & Radiator Duct C from the origin
 ![fp024a_cfd_radiator-c-diff](https://user-images.githubusercontent.com/3119480/37872900-e59d58d2-304b-11e8-8715-01a28353b87d.gif)
 
 - Sidepod C / Radiator Duct C
-  - 27.5mm higher at the rear end
-  - 40% larger rear end outlet
-    - Origin    : 3939.8728 mm<sup>2</sup>
+  - 27.5mm Higher at the Rear End
+  - 40% Larger Rear End Outlet
+    - Origin : 3939.8728 mm<sup>2</sup>
     - Sidepod C : 5529.3174 mm<sup>2</sup>
-  - 9.4% smaller radiator duct intake
+  - 9.4% Smaller Radiator Duct Intake
   - 10% Larger Radiator Duct C Size
     - 450mm x 330mm x 40mm (Origin : 450mm x 300mm x 40mm)
   - Radiator Duct C Model for CFD : 10mm x 10mm Square Holes
