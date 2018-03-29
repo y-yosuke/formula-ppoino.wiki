@@ -409,13 +409,28 @@ Sidepod C - Radiatro Duct C
 Sidepod C - Radiator Duct D
 ![fp024a_cfd_radiator_u-mag_sidepod-c_radiator-duct-d](https://user-images.githubusercontent.com/3119480/37950084-433e2aca-31d2-11e8-819f-ab544c46e62b.png)
 
+<br><br>
+
 ---
 
 ## Radiator Duct Turning Vanes
 
 Radiator Duct Turning Vanes were tested for improving the distribution of Radiator Flow.
 
+Turning Fillet
+![fp024a_cfd_radiator-duct_turning-fillet](https://user-images.githubusercontent.com/3119480/38074990-b5bc42b8-336b-11e8-8443-321a50617d29.png)
 
+Turning Vane - Vertical
+![fp024a_cfd_radiator-duct_turning-vane-v](https://user-images.githubusercontent.com/3119480/38074995-b665908e-336b-11e8-9e1e-51589516ba58.png)
+
+Turning Vane - Vertical 2 pcs
+![fp024a_cfd_radiator-duct_turning-vane-v-2pcs](https://user-images.githubusercontent.com/3119480/38074993-b63b595e-336b-11e8-8450-6a90a1a8ff7e.png)
+
+Turning Vane - Horizontal
+![fp024a_cfd_radiator-duct_turning-vane-h](https://user-images.githubusercontent.com/3119480/38074992-b6119876-336b-11e8-8741-a398fbb51dc4.png)
+
+Turning Vane - Horizontal B
+![fp024a_cfd_radiator-duct_turning-vane-h-b](https://user-images.githubusercontent.com/3119480/38074991-b5e67ee8-336b-11e8-9c13-f7bf920239c6.png)
 
 ---
 
