@@ -471,9 +471,9 @@ Coef. | Control | V Fillet | V 1pc | V 2pcs | H | H-B | Remarks
 
 - Drags and Downforces of Vertical Fillet and Vertical Turning Vanes are the same with Control
 - Rear Downforce decreases slightly in the case of Horizontal Turning Vanes
-- Radiator Flow increases 2.9% at the maximum in "Truning Vane - Horizontal B"
+- Radiator Flow increases 2.9% at most in "Truning Vane - Horizontal B"
   - Less effective than the improvements by Outlet Louvers
-- 
+- Radiator Flow Distribution improves in the all case of Turning Vanes as shown below
 
 ---
 
