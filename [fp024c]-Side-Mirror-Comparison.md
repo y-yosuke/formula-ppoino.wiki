@@ -21,17 +21,32 @@
 
 ![fp-024c_cfd-model_side-mirrors](https://user-images.githubusercontent.com/3119480/44392217-a51d1e00-a56c-11e8-8aae-03bbf1a8f7fe.gif)
 
+#### Side Mirrorless
+
 <img src="https://user-images.githubusercontent.com/3119480/44392216-a51d1e00-a56c-11e8-9740-5d5143e6d51d.png" width="300px" align="right" style="margin-left: 15px;">
+
+- No Mirror
+
+<br>
+<br>
+<br>
+
+#### Side Mirror Origin
 
 <img src="https://user-images.githubusercontent.com/3119480/44392213-a4848780-a56c-11e8-8221-ee59fd6d1f78.png" width="300px" align="right" style="margin-left: 15px;">
 
+- 
+
+#### Side Mirror B
+
 <img src="https://user-images.githubusercontent.com/3119480/44392209-a3ebf100-a56c-11e8-8d85-e413a028f218.png" width="300px" align="right" style="margin-left: 15px;">
+
+- Passive Flow Jet
+- 
 
 <img src="https://user-images.githubusercontent.com/3119480/44392210-a4848780-a56c-11e8-870b-e07548bf5874.png" width="300px" align="right" style="margin-left: 15px;">
 
-![fp-024c_cfd-model_side-mirror_origin](https://user-images.githubusercontent.com/3119480/44392213-a4848780-a56c-11e8-8221-ee59fd6d1f78.png)
-![fp-024c_cfd-model_side-mirror_b](https://user-images.githubusercontent.com/3119480/44392209-a3ebf100-a56c-11e8-8d85-e413a028f218.png)
-![fp-024c_cfd-model_side-mirror_c](https://user-images.githubusercontent.com/3119480/44392210-a4848780-a56c-11e8-870b-e07548bf5874.png)
+
 
 ## Simulations
 
