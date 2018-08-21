@@ -23,7 +23,7 @@
 
 #### Side Mirrorless
 
-<img src="https://user-images.githubusercontent.com/3119480/44392216-a51d1e00-a56c-11e8-9740-5d5143e6d51d.png" width="45%" align="left" style="margin-right: 15px;">
+<img src="https://user-images.githubusercontent.com/3119480/44392216-a51d1e00-a56c-11e8-9740-5d5143e6d51d.png" width="45%" align="left" style="margin: 15px 15px 15px 15px;">
 
 - No Mirror
 
