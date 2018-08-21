@@ -14,7 +14,7 @@
 - Overall Width : 1800 [mm]
 - Wheel Base : 2650 [mm]
 
-![Overview][fp-024c_cfd-model_overview](https://user-images.githubusercontent.com/3119480/44393143-dac30680-a56e-11e8-8336-48f1843bfbf2.png)
+![Overview][fp-024c_cfd-model_overview](https://user-images.githubusercontent.com/3119480/44393143-dac30680-a56e-11e8-8336-48f1843bfbf2.png)]
 
 Side Mirror CFD Models (GIF Animation)
 ![fp-024c_cfd-model_side-mirrors](https://user-images.githubusercontent.com/3119480/44392217-a51d1e00-a56c-11e8-8aae-03bbf1a8f7fe.gif)
