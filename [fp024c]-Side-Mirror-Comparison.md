@@ -1,4 +1,4 @@
-# fp024c - Side Mirrors Comparison
+# fp024c - Side Mirror Comparison
 
 ## Models
 
