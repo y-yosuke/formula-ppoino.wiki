@@ -35,7 +35,6 @@
 <br>
 <br>
 <br>
-<br>
 
 #### Side Mirror Origin
 
@@ -61,8 +60,6 @@
 - Passive Flow Jet
 - No corner with radius less than 2.5[mm]
 
-<br>
-<br>
 <br>
 <br>
 <br>
