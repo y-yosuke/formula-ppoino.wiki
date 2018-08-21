@@ -34,6 +34,8 @@
 <br>
 <br>
 <br>
+<br>
+<br>
 
 #### Side Mirror Origin
 
@@ -41,6 +43,9 @@
 
 - Closed Fairing
 
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -63,6 +68,9 @@
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
 
 #### Side Mirror C
 
@@ -72,6 +80,9 @@
 - Shape of Side Mirror B extended forward
 - No corner with radius less than 2.5[mm]
 
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
