@@ -23,7 +23,7 @@
 
 #### Side Mirrorless
 
-<img src="https://user-images.githubusercontent.com/3119480/44392216-a51d1e00-a56c-11e8-9740-5d5143e6d51d.png" width="300px" align="right" style="margin-left: 15px;">
+<img src="https://user-images.githubusercontent.com/3119480/44392216-a51d1e00-a56c-11e8-9740-5d5143e6d51d.png" width="45%" align="leftt" style="margin-right: 15px;">
 
 - No Mirror
 
@@ -37,7 +37,7 @@
 
 #### Side Mirror Origin
 
-<img src="https://user-images.githubusercontent.com/3119480/44392213-a4848780-a56c-11e8-8221-ee59fd6d1f78.png" width="300px" align="right" style="margin-left: 15px;">
+<img src="https://user-images.githubusercontent.com/3119480/44392213-a4848780-a56c-11e8-8221-ee59fd6d1f78.png" width="45%" align="left" style="margin-right: 15px;">
 
 - Closed Fairing
 
