@@ -11,7 +11,7 @@
 Side Mirror CFD Models (GIF Animation)
 ![fp-024c_cfd-model_side-mirrors](https://user-images.githubusercontent.com/3119480/44392217-a51d1e00-a56c-11e8-8aae-03bbf1a8f7fe.gif)
 
-<img src="https://user-images.githubusercontent.com/3119480/44392216-a51d1e00-a56c-11e8-9740-5d5143e6d51d.png" width="300px" align="right"style="margin-left: 15px;">
+<img src="https://user-images.githubusercontent.com/3119480/44392216-a51d1e00-a56c-11e8-9740-5d5143e6d51d.png" width="300px" align="right" style="margin-left: 15px;">
 
 ![fp-024c_cfd-model_side-mirrorless](https://user-images.githubusercontent.com/3119480/44392216-a51d1e00-a56c-11e8-9740-5d5143e6d51d.png)
 ![fp-024c_cfd-model_side-mirror_origin](https://user-images.githubusercontent.com/3119480/44392213-a4848780-a56c-11e8-8221-ee59fd6d1f78.png)
