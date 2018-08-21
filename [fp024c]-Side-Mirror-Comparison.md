@@ -52,7 +52,8 @@
 <img src="https://user-images.githubusercontent.com/3119480/44392209-a3ebf100-a56c-11e8-8d85-e413a028f218.png" width="300px" align="right" style="margin-left: 15px;">
 
 - Passive Flow Jet
-- 
+- No corner with radius less than 2.5[mm]
+
 <br>
 <br>
 <br>
@@ -65,7 +66,10 @@
 
 <img src="https://user-images.githubusercontent.com/3119480/44392210-a4848780-a56c-11e8-870b-e07548bf5874.png" width="300px" align="right" style="margin-left: 15px;">
 
-- 
+- Closed Fairing
+- Shape of Side Mirror B extended forward
+- No corner with radius less than 2.5[mm]
+
 <br>
 <br>
 <br>
