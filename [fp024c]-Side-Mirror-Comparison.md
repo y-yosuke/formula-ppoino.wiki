@@ -32,12 +32,16 @@
 <br>
 <br>
 <br>
+<br>
 
 #### Side Mirror Origin
 
 <img src="https://user-images.githubusercontent.com/3119480/44392213-a4848780-a56c-11e8-8221-ee59fd6d1f78.png" width="300px" align="right" style="margin-left: 15px;">
 
 - 
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -53,12 +57,20 @@
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
 
 #### Side Mirror C
 
 <img src="https://user-images.githubusercontent.com/3119480/44392210-a4848780-a56c-11e8-870b-e07548bf5874.png" width="300px" align="right" style="margin-left: 15px;">
 
 - 
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ## Simulations
 
