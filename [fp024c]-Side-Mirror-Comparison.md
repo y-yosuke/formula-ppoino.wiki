@@ -13,7 +13,7 @@
 - Overall Length : 3980 [mm]
 - Overall Width : 1800 [mm]
 - Wheel Base : 2650 [mm]
-- Road Legal Design (Japan)
+- Road Legal Design
 
 ![fp-024c_cfd-model_overview](https://user-images.githubusercontent.com/3119480/44393143-dac30680-a56e-11e8-8336-48f1843bfbf2.png)
 
@@ -30,12 +30,18 @@
 <br>
 <br>
 <br>
+<br>
+<br>
 
 #### Side Mirror Origin
 
 <img src="https://user-images.githubusercontent.com/3119480/44392213-a4848780-a56c-11e8-8221-ee59fd6d1f78.png" width="300px" align="right" style="margin-left: 15px;">
 
 - 
+<br>
+<br>
+<br>
+<br>
 
 #### Side Mirror B
 
@@ -43,10 +49,16 @@
 
 - Passive Flow Jet
 - 
+<br>
+<br>
+<br>
+<br>
+
+#### Side Mirror C
 
 <img src="https://user-images.githubusercontent.com/3119480/44392210-a4848780-a56c-11e8-870b-e07548bf5874.png" width="300px" align="right" style="margin-left: 15px;">
 
-
+- 
 
 ## Simulations
 
