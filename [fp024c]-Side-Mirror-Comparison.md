@@ -100,13 +100,13 @@ Streamlines around the mirrors (GIF Animation)
 
 ![fp024c_cfd_side-mirrors_ym650-streamlines](https://user-images.githubusercontent.com/3119480/44390378-1a3a2480-a568-11e8-9dda-97d217eaad8c.gif)
 
-<img src="https://user-images.githubusercontent.com/3119480/44390377-1a3a2480-a568-11e8-9797-da082a9dcad5.png" width="50%" align="right" style="margin-left: 15px;">
+<img src="https://user-images.githubusercontent.com/3119480/44390377-1a3a2480-a568-11e8-9797-da082a9dcad5.png" width="60%" align="right" style="margin-left: 15px;">
 
-<img src="https://user-images.githubusercontent.com/3119480/44390376-1a3a2480-a568-11e8-9bfd-cc60e7e07b8e.png" width="50%" align="right" style="margin-left: 15px;">
+<img src="https://user-images.githubusercontent.com/3119480/44390376-1a3a2480-a568-11e8-9bfd-cc60e7e07b8e.png" width="60%" align="right" style="margin-left: 15px;">
 
-<img src="https://user-images.githubusercontent.com/3119480/44390374-19a18e00-a568-11e8-8b40-a5a68ccdfd39.png" width="50%" align="right" style="margin-left: 15px;">
+<img src="https://user-images.githubusercontent.com/3119480/44390374-19a18e00-a568-11e8-8b40-a5a68ccdfd39.png" width="60%" align="right" style="margin-left: 15px;">
 
-<img src="https://user-images.githubusercontent.com/3119480/44390375-19a18e00-a568-11e8-8452-a8f98fe1a4cd.png" width="50%" align="right" style="margin-left: 15px;">
+<img src="https://user-images.githubusercontent.com/3119480/44390375-19a18e00-a568-11e8-8452-a8f98fe1a4cd.png" width="60%" align="right" style="margin-left: 15px;">
 
 
 
