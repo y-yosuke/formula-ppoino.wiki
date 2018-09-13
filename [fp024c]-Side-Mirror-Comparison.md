@@ -23,7 +23,7 @@
 
 #### Side Mirrorless
 
-<img src="https://user-images.githubusercontent.com/3119480/44392216-a51d1e00-a56c-11e8-9740-5d5143e6d51d.png"  align="right" width="50%">
+<img src="https://user-images.githubusercontent.com/3119480/44392216-a51d1e00-a56c-11e8-9740-5d5143e6d51d.png"  align="right" width="60%">
 
 - No Mirror
 
@@ -39,7 +39,7 @@
 
 #### Side Mirror Origin
 
-<img src="https://user-images.githubusercontent.com/3119480/44392213-a4848780-a56c-11e8-8221-ee59fd6d1f78.png" align="right" width="50%">
+<img src="https://user-images.githubusercontent.com/3119480/44392213-a4848780-a56c-11e8-8221-ee59fd6d1f78.png" align="right" width="60%">
 
 - Closed Fairing
 
@@ -55,7 +55,7 @@
 
 #### Side Mirror B
 
-<img src="https://user-images.githubusercontent.com/3119480/44392209-a3ebf100-a56c-11e8-8d85-e413a028f218.png" align="right" width="50%">
+<img src="https://user-images.githubusercontent.com/3119480/44392209-a3ebf100-a56c-11e8-8d85-e413a028f218.png" align="right" width="60%">
 
 - Passive Flow Jet
 - No corner with radius less than 2.5[mm]
@@ -70,7 +70,7 @@
 
 #### Side Mirror C
 
-<img src="https://user-images.githubusercontent.com/3119480/44392210-a4848780-a56c-11e8-870b-e07548bf5874.png" align="right" width="50%">
+<img src="https://user-images.githubusercontent.com/3119480/44392210-a4848780-a56c-11e8-870b-e07548bf5874.png" align="right" width="60%">
 
 - Closed Fairing
 - Shape of Side Mirror B extended forward
