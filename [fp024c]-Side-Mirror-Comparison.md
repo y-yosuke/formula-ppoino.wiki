@@ -22,23 +22,11 @@
 ![fp-024c_cfd-model_side-mirrors](https://user-images.githubusercontent.com/3119480/44392217-a51d1e00-a56c-11e8-8aae-03bbf1a8f7fe.gif)
 
 
-#### Side Mirrorless
-
 <img src="https://user-images.githubusercontent.com/3119480/44392216-a51d1e00-a56c-11e8-9740-5d5143e6d51d.png"  align="right" width="60%">
 
-- No Mirror
+#### Side Mirrorless
 
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+- No Mirror
 
 <img src="https://user-images.githubusercontent.com/3119480/44392213-a4848780-a56c-11e8-8221-ee59fd6d1f78.png" align="right" width="60%" style="page-break-before: always;">
 
