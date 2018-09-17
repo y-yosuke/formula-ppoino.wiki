@@ -11,7 +11,7 @@ The design of the side mirror seems to use a passive flow jet control.
 - https://scholarlyrepository.miami.edu/cgi/viewcontent.cgi?article=1506&context=oa_theses
 
 To know charactaristics of passive flow jet side mirrors,
-I designed road-legal side mirrors of passive flow jet and of closed fairing,
+
 
 
 
