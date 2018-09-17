@@ -106,7 +106,7 @@ A passive flow jet mirror and closed fairing mirrors are compared in CFD simulat
 
 Freestream Velocity Magnitude Value : 30	 [m/s]				
 
-### Results
+### Results - Coefficients
 
 #### Side Mirror-less			
 												
