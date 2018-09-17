@@ -1,4 +1,4 @@
-# fp024c - Side Mirror Comparison
+# fp024c - Side Mirror Comparison (Passive Flow Jet Control)
 
 ## Introduction
 
