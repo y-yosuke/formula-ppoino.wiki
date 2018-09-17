@@ -1,7 +1,5 @@
 # fp024c - Side Mirror Comparison (Passive Flow Jet Control)
 
----
-
 ## Introduction
 
 Ferrari introduced very interesting side mirrors for their 2018 F1 car.
@@ -103,6 +101,25 @@ A passive flow jet mirror and closed fairing mirrors are compared in CFD simulat
 ---
 
 ## Simulations
+
+### Conditions
+
+Freestream Velocity Magnitude Value : 30	 [m/s]				
+
+### Results
+
+fp024c / Side Mirror-less			
+												
+Coef.	| Whole Car | Body & Mirror | Body | Mirror | Fr Wheel | Rr Wheel
+---	|	---	|	---	|	---	|	---	|	---	|	---
+Cm	|	0.0229	|	-0.0023	|	-0.0023	|	0.0000	|	0.0212	|	0.0040
+Cd	|	0.5606	|	0.4481	|	0.4481	|	0.0000	|	0.0495	|	0.0629
+Cl	|	-0.1979	|	-0.2359	|	-0.2359	|	0.0000	|	0.0305	|	0.0074
+Clf	|	-0.0761	|	-0.1202	|	-0.1202	|	0.0000	|	0.0365	|	0.0077
+Clr	|	-0.1218	|	-0.1156	|	-0.1156	|	0.0000	|	-0.0059	|	-0.0003
+CoP	|	0.6155	|	0.4902	|	0.4902	|		|	-0.1943	|	-0.0355
+L/D	|	-0.3531	|	-0.5263	|	-0.5263	|		|	0.6163	|	0.1180
+RF	|	0.1616	|	m<sup>3</sup>/s	|		|		|		|	
 
 Streamlines around the mirrors (GIF Animation)
 
