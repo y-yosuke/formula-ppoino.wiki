@@ -111,7 +111,7 @@ Freestream Velocity Magnitude Value : 30	 [m/s]
 fp024c / Side Mirror-less			
 												
 Coef.	| Whole Car | Body & Mirror | Body | Mirror | Fr Wheel | Rr Wheel
----	|	---	|	---	|	---	|	---	|	---	|	---
+---	| ---: | ---: | ---: | ---: | ---: | ---: 
 Cm	|	0.0229	|	-0.0023	|	-0.0023	|	0.0000	|	0.0212	|	0.0040
 Cd	|	0.5606	|	0.4481	|	0.4481	|	0.0000	|	0.0495	|	0.0629
 Cl	|	-0.1979	|	-0.2359	|	-0.2359	|	0.0000	|	0.0305	|	0.0074
