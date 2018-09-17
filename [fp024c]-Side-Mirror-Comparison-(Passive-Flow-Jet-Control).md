@@ -10,7 +10,7 @@ The design of the side mirror seems to use a passive flow jet control.
 
 - https://scholarlyrepository.miami.edu/cgi/viewcontent.cgi?article=1506&context=oa_theses
 
-To know charactaristics of passive flow jet side mirrors,
+A passive flow jet mirror and closed fairing mirrors are compared in CFD simulations to know their charactaristics .
 
 
 
