@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Ferrari introduced interesting side mirrors for their 2018 F1 car.
+Ferrari introduced very interesting side mirrors for their 2018 F1 car.
 
 - https://www.formula1.com/en/latest/technical/2018/4/tech-tuesday--how-ferraris-f1-car-has-evolved-from-2017-to-2018.html
 
