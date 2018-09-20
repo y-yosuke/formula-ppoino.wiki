@@ -161,7 +161,7 @@ RF	|	0.1622	|	m<sup>3</sup>/s	|		|		|		|
 
 #### Coefficients
 
-Coef.	| Mirrorless | Side Mirror<br> Origin | Side Mirror<br> B | Side Mirror<br> C
+Coef.	| Mirrorless | Side Mirror Origin | Side Mirror B | Side Mirror C
 ---	| ---: | ---: | ---: | ---:
 Cd	|	0.5606	|	0.5630	|	0.5655	|	0.5653
 Cl	|	-0.1979	|	-0.1759	|	-0.1953	|	-0.1942
@@ -173,7 +173,7 @@ RF	|	0.1616	|	0.1619	|	0.1620	|	0.1622
 
 Differences from Mirrorless
 
-Coef.	| Mirrorless	| Side Mirror<br> Origin | Side Mirror<br> B | Side Mirror<br> C
+Coef.	| Mirrorless	| Side Mirror Origin | Side Mirror B | Side Mirror C
 ---	| ---: | ---: | ---: | ---:
 Cd	|	0.0000	|	0.0024	|	0.0050	|	0.0047
 Cl	|	0.0000	|	0.0220	|	0.0026	|	0.0037
