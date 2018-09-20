@@ -229,7 +229,9 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 
 
-### Streamlines around the mirrors (GIF Animation)
+### Streamline Comparison
+
+#### Streamlines around the mirrors (GIF Animation)
 
 ![fp024c_cfd_side-mirrors_ym650-streamlines](https://user-images.githubusercontent.com/3119480/44390378-1a3a2480-a568-11e8-9dda-97d217eaad8c.gif)
 
