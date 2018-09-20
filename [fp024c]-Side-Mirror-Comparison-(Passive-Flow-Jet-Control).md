@@ -157,9 +157,9 @@ L/D	|	-0.3435	|	-0.5104	|	-0.5230	|	0.1429	|	0.6127	|	0.1133
 RF	|	0.1622	|	m<sup>3</sup>/s	|		|		|		|	
 
 
-#### Coefficient Comparisons
+### Coefficient Comparisons
 
-##### Cl Comparison
+#### Cl Comparison
 
 Mirror Type	|	Whole Car	|	Body	|	Mirror	|	Fr Wheel	|	Rr Wheel
 ---	|	---:	|	---:	|	---:	|	---:	|	---:
@@ -167,6 +167,10 @@ Mirrorless	|	-0.1979	|	-0.2359	|	0.0000	|	0.0305	|	0.0074
 Side Mirror Origin	|	-0.1759	|	-0.2273	|	0.0147	|	0.0302	|	0.0065
 Side Mirror B	|	-0.1953	|	-0.2345	|	0.0020	|	0.0303	|	0.0068
 Side Mirror C	|	-0.1942	|	-0.2326	|	0.0012	|	0.0301	|	0.0071
+
+
+
+
 Streamlines around the mirrors (GIF Animation)
 
 ![fp024c_cfd_side-mirrors_ym650-streamlines](https://user-images.githubusercontent.com/3119480/44390378-1a3a2480-a568-11e8-9dda-97d217eaad8c.gif)
