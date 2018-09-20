@@ -183,6 +183,13 @@ CoP	|	0.0000	|	0.0739	|	0.0298	|	0.0341
 L/D	|	0.0000	|	0.0406	|	0.0078	|	0.0096
 RF	|	0.0000	|	0.0003	|	0.0004	|	0.0006
 
+![fp024c_cfd_coef-comparison](https://user-images.githubusercontent.com/3119480/45804453-1c260d80-bcf7-11e8-9007-ec8b1120ccb1.png)
+
+
+#### Cd Comparison
+
+![fp024c_cfd_cd-comparison](https://user-images.githubusercontent.com/3119480/45804451-1c260d80-bcf7-11e8-8ce4-0fa5c4a1b730.png)
+
 
 #### Cl Comparison
 
@@ -193,6 +200,7 @@ Side Mirror Origin	|	-0.1759	|	-0.2273	|	0.0147	|	0.0302	|	0.0065
 Side Mirror B	|	-0.1953	|	-0.2345	|	0.0020	|	0.0303	|	0.0068
 Side Mirror C	|	-0.1942	|	-0.2326	|	0.0012	|	0.0301	|	0.0071
 
+![fp024c_cfd_cl-comparison](https://user-images.githubusercontent.com/3119480/45804452-1c260d80-bcf7-11e8-8c4f-6384fd2c42d0.png)
 
 
 
