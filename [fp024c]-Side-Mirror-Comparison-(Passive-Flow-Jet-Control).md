@@ -157,9 +157,9 @@ L/D	|	-0.3435	|	-0.5104	|	-0.5230	|	0.1429	|	0.6127	|	0.1133
 RF	|	0.1622	|	m<sup>3</sup>/s	|		|		|		|	
 
 
-### Coefficient Comparisons
+### Comparisons of Coefficients
 
-#### Coefficients and Radiator Flow
+#### Coefficients and Radiator Flow Comparison
 
 Coef.	| Mirrorless | Side Mirror Origin | Side Mirror B | Side Mirror C
 ---	| ---: | ---: | ---: | ---:
@@ -171,7 +171,7 @@ CoP	|	0.6155	|	0.6894	|	0.6453	|	0.6496
 L/D	|	-0.3531	|	-0.3124	|	-0.3453	|	-0.3435
 RF	|	0.1616	|	0.1619	|	0.1620	|	0.1622
 
-##### Coefficients and Radiator Flow - Differences from Mirrorless
+Differences from Mirrorless
 
 Coef.	| Mirrorless	| Side Mirror Origin | Side Mirror B | Side Mirror C
 ---	| ---: | ---: | ---: | ---:
