@@ -200,6 +200,15 @@ Side Mirror Origin	|	-0.1759	|	-0.2273	|	0.0147	|	0.0302	|	0.0065
 Side Mirror B	|	-0.1953	|	-0.2345	|	0.0020	|	0.0303	|	0.0068
 Side Mirror C	|	-0.1942	|	-0.2326	|	0.0012	|	0.0301	|	0.0071
 
+Differences from Mirrorless
+
+Mirror Type	|	Whole Car	|	Body	|	Mirror	|	Fr Wheel	|	Rr Wheel
+---	|	---:	|	---:	|	---:	|	---:	|	---:
+Mirrorless	|	0.0000	|	0.0000	|	0.0000	|	0.0000	|	0.0000
+Side Mirror Origin	|	0.0220	|	0.0085	|	0.0147	|	-0.0003	|	-0.0009
+Side Mirror B	|	0.0026	|	0.0014	|	0.0020	|	-0.0002	|	-0.0006
+Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
+
 ![fp024c_cfd_cl-comparison](https://user-images.githubusercontent.com/3119480/45804452-1c260d80-bcf7-11e8-8c4f-6384fd2c42d0.png)
 
 
