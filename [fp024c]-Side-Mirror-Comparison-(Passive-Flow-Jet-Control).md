@@ -161,8 +161,8 @@ RF	|	0.1622	|	m<sup>3</sup>/s	|		|		|		|
 
 #### Coefficients
 
-Coef.	|	Mirrorless	|	Side Mirror Origin	|	Side Mirror B	|	Side Mirror C
----	|	---	|	---	|	---	|	---
+Coef.	| Mirrorless | Side Mirror<br> Origin | Side Mirror<br> B | Side Mirror<br> C
+---	| ---: | ---: | ---: | ---:
 Cd	|	0.5606	|	0.5630	|	0.5655	|	0.5653
 Cl	|	-0.1979	|	-0.1759	|	-0.1953	|	-0.1942
 Clf	|	-0.0761	|	-0.0546	|	-0.0693	|	-0.0680
@@ -173,8 +173,8 @@ RF	|	0.1616	|	0.1619	|	0.1620	|	0.1622
 
 Differences from Mirrorless
 
-Coef.	|	Mirrorless	|	Side Mirror Origin	|	Side Mirror B	|	Side Mirror C
----	|	---	|	---	|	---	|	---
+Coef.	| Mirrorless	| Side Mirror<br> Origin | Side Mirror<br> B | Side Mirror<br> C
+---	| ---: | ---: | ---: | ---:
 Cd	|	0.0000	|	0.0024	|	0.0050	|	0.0047
 Cl	|	0.0000	|	0.0220	|	0.0026	|	0.0037
 Clf	|	0.0000	|	0.0215	|	0.0068	|	0.0081
@@ -182,6 +182,8 @@ Clr	|	0.0000	|	0.0005	|	-0.0042	|	-0.0043
 CoP	|	0.0000	|	0.0739	|	0.0298	|	0.0341
 L/D	|	0.0000	|	0.0406	|	0.0078	|	0.0096
 RF	|	0.0000	|	0.0003	|	0.0004	|	0.0006
+
+
 #### Cl Comparison
 
 Mirror Type	|	Whole Car	|	Body	|	Mirror	|	Fr Wheel	|	Rr Wheel
