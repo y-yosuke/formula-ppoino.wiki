@@ -188,6 +188,22 @@ RF	|	0.0000	|	0.0003	|	0.0004	|	0.0006
 
 #### Cd Comparison
 
+Mirror Type	|	Whole Car	|	Body	|	Mirror	|	Fr Wheel	|	Rr Wheel
+---	|	---:	|	---:	|	---:	|	---:	|	---:
+Mirrorless	|	0.5606	|	0.4481	|	0.0000	|	0.0495	|	0.0629
+Side Mirror Origin	|	0.5630	|	0.4442	|	0.0078	|	0.0490	|	0.0619
+Side Mirror B	|	0.5655	|	0.4459	|	0.0075	|	0.0494	|	0.0628
+Side Mirror C	|	0.5653	|	0.4448	|	0.0085	|	0.0492	|	0.0628
+
+Differences from Mirrorless
+
+Mirror Type	|	Whole Car	|	Body	|	Mirror	|	Fr Wheel	|	Rr Wheel
+---	|	---:	|	---:	|	---:	|	---:	|	---:
+Mirrorless	|	0.0000	|	0.0000	|	0.0000	|	0.0000	|	0.0000
+Side Mirror Origin	|	0.0024	|	-0.0039	|	0.0078	|	-0.0005	|	-0.0010
+Side Mirror B	|	0.0050	|	-0.0023	|	0.0075	|	-0.0002	|	-0.0001
+Side Mirror C	|	0.0047	|	-0.0033	|	0.0085	|	-0.0003	|	-0.0002
+
 ![fp024c_cfd_cd-comparison](https://user-images.githubusercontent.com/3119480/45804451-1c260d80-bcf7-11e8-8ce4-0fa5c4a1b730.png)
 
 
