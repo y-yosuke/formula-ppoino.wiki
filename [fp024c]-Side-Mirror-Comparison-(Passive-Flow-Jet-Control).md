@@ -158,10 +158,11 @@ CoP	|	0.6496	|	0.5171	|	0.5058	|	-1.6393	|	-0.1956	|	-0.0783
 L/D	|	-0.3435	|	-0.5104	|	-0.5230	|	0.1429	|	0.6127	|	0.1133
 RF	|	0.1622	|	m<sup>3</sup>/s	|		|		|		|	
 
+---
 
-### Comparisons
+## Comparisons
 
-#### Coefficients and Radiator Flow Comparison
+### Coefficients and Radiator Flow Comparison
 
 Coef.	| Mirrorless | Side Mirror Origin | Side Mirror B | Side Mirror C
 ---	| ---: | ---: | ---: | ---:
@@ -188,7 +189,7 @@ RF	|	0.0000	|	0.0003	|	0.0004	|	0.0006
 ![fp024c_cfd_coef-comparison](https://user-images.githubusercontent.com/3119480/45804453-1c260d80-bcf7-11e8-9007-ec8b1120ccb1.png)
 
 
-#### Cd Comparison
+### Cd Comparison
 
 Mirror Type	|	Whole Car	|	Body	|	Mirror	|	Fr Wheel	|	Rr Wheel
 ---	|	---:	|	---:	|	---:	|	---:	|	---:
@@ -209,7 +210,7 @@ Side Mirror C	|	0.0047	|	-0.0033	|	0.0085	|	-0.0003	|	-0.0002
 ![fp024c_cfd_cd-comparison](https://user-images.githubusercontent.com/3119480/45804451-1c260d80-bcf7-11e8-8ce4-0fa5c4a1b730.png)
 
 
-#### Cl Comparison
+### Cl Comparison
 
 Mirror Type	|	Whole Car	|	Body	|	Mirror	|	Fr Wheel	|	Rr Wheel
 ---	|	---:	|	---:	|	---:	|	---:	|	---:
@@ -231,13 +232,13 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 
 
-#### Streamline Comparison
+### Streamline Comparison
 
-##### Streamlines around the mirrors (GIF Animation)
+#### Streamlines around the mirrors (GIF Animation)
 
 ![fp024c_cfd_side-mirrors_ym650-streamlines](https://user-images.githubusercontent.com/3119480/44390378-1a3a2480-a568-11e8-9dda-97d217eaad8c.gif)
 
-##### Side Mirrorless
+#### Side Mirrorless
 
 
 <img src="https://user-images.githubusercontent.com/3119480/44390377-1a3a2480-a568-11e8-9797-da082a9dcad5.png" width="60%" align="right" style="margin-left: 15px;">
@@ -262,8 +263,10 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 <img src="https://user-images.githubusercontent.com/3119480/44390375-19a18e00-a568-11e8-8452-a8f98fe1a4cd.png" width="60%" align="right" style="margin-left: 15px;">
 
-#### U-magnitude Comparison
+### U-magnitude Comparison
 
 ![fp024c_cfd_u-mag_side-mirrors_ym650](https://user-images.githubusercontent.com/3119480/45863156-d9743c00-bdaf-11e8-8ddf-7e1d76dc215b.gif)
+
+---
 
 ## Summary
