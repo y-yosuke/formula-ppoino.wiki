@@ -104,7 +104,9 @@ A passive flow jet mirror and closed fairing mirrors are compared in CFD simulat
 
 ### Conditions
 
-Freestream Velocity Magnitude Value : 30	 [m/s]				
+- Freestream Velocity Magnitude Value : 30 [m/s]
+- Ride Height : Front / Rear = 110 [mm] / 110 [mm]
+- RF : Radiator Flow [m<sup>3</sup>/s]
 
 ### Results - Coefficients
 
