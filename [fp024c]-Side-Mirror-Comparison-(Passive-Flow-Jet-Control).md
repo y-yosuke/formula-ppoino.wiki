@@ -159,7 +159,7 @@ L/D	|	-0.3435	|	-0.5104	|	-0.5230	|	0.1429	|	0.6127	|	0.1133
 RF	|	0.1622	|	m<sup>3</sup>/s	|		|		|		|	
 
 
-### Comparisons of Coefficients
+### Comparisons
 
 #### Coefficients and Radiator Flow Comparison
 
@@ -231,13 +231,13 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 
 
-### Streamline Comparison
+#### Streamline Comparison
 
-#### Streamlines around the mirrors (GIF Animation)
+##### Streamlines around the mirrors (GIF Animation)
 
 ![fp024c_cfd_side-mirrors_ym650-streamlines](https://user-images.githubusercontent.com/3119480/44390378-1a3a2480-a568-11e8-9dda-97d217eaad8c.gif)
 
-#### Side Mirrorless
+##### Side Mirrorless
 
 
 <img src="https://user-images.githubusercontent.com/3119480/44390377-1a3a2480-a568-11e8-9797-da082a9dcad5.png" width="60%" align="right" style="margin-left: 15px;">
@@ -262,7 +262,7 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 <img src="https://user-images.githubusercontent.com/3119480/44390375-19a18e00-a568-11e8-8452-a8f98fe1a4cd.png" width="60%" align="right" style="margin-left: 15px;">
 
-### U-magnitude Comparison
+#### U-magnitude Comparison
 
 ![fp024c_cfd_u-mag_side-mirrors_ym650](https://user-images.githubusercontent.com/3119480/45863156-d9743c00-bdaf-11e8-8ddf-7e1d76dc215b.gif)
 
