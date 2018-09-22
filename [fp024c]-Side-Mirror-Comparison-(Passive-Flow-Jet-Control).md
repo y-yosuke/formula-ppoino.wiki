@@ -37,6 +37,7 @@ A passive flow jet mirror and closed fairing mirrors are compared in CFD simulat
 
 - No Mirror
 
+<div style="margin-bottom: 5em;" >
 <br>
 <br>
 <br>
