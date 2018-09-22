@@ -257,7 +257,6 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 <br>
 <br>
 <br>
-<br>
 
 #### Side Mirror B
 
