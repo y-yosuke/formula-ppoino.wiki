@@ -235,6 +235,8 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 #### Side Mirrorless
 
+- Slight Upward Flow around the area for Side Mirrors
+
 <img src="https://user-images.githubusercontent.com/3119480/44390377-1a3a2480-a568-11e8-9797-da082a9dcad5.png" width="60%" align="right" style="margin-left: 15px;">
 
 <br>
