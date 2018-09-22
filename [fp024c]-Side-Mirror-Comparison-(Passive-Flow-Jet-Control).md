@@ -263,9 +263,33 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 <img src="https://user-images.githubusercontent.com/3119480/44390375-19a18e00-a568-11e8-8452-a8f98fe1a4cd.png" width="60%" align="right" style="margin-left: 15px;">
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 ### U-magnitude Comparison
 
 ![fp024c_cfd_u-mag_side-mirrors_ym650](https://user-images.githubusercontent.com/3119480/45863156-d9743c00-bdaf-11e8-8ddf-7e1d76dc215b.gif)
+
+![fp024c_cfd_u-mag_side-mirror-b-c_ym650_zoomin-more](https://user-images.githubusercontent.com/3119480/45868260-37108480-bdc0-11e8-8e18-abb39432c11f.gif)
+
+![fp024c_cfd_u-mag_side-mirror-b_ym650_zoomin-more](https://user-images.githubusercontent.com/3119480/45868258-37108480-bdc0-11e8-9cbd-d99167db4e30.png)
+![fp024c_cfd_u-mag_side-mirror-c_ym650_zoomin-more](https://user-images.githubusercontent.com/3119480/45868261-37108480-bdc0-11e8-8518-133ff461c0f9.png)
+
 
 ---
 
