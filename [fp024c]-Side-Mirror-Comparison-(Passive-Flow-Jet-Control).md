@@ -274,7 +274,8 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 <img src="https://user-images.githubusercontent.com/3119480/44390375-19a18e00-a568-11e8-8452-a8f98fe1a4cd.png" width="60%" align="right" style="margin-left: 15px;">
 
-- The changes in flow seem small but a little larger than those of "Side Mirror B".
+- The flow resembles that of "side mirror B".
+- Some of the flow passing below the mirror is bent upward.
 
 <br>
 <br>
