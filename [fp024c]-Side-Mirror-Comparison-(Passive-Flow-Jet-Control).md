@@ -30,22 +30,14 @@ A passive flow jet mirror and closed fairing mirrors are compared in CFD simulat
 ![fp-024c_cfd-model_side-mirrors](https://user-images.githubusercontent.com/3119480/44392217-a51d1e00-a56c-11e8-8aae-03bbf1a8f7fe.gif)
 
 <br>
-
+<div>
 #### Side Mirrorless
 
 <img src="https://user-images.githubusercontent.com/3119480/44392216-a51d1e00-a56c-11e8-9740-5d5143e6d51d.png"  align="right" width="50%">
 
 - No Mirror
 
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+</div>
 
 #### Side Mirror Origin
 
