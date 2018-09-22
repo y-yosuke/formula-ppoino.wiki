@@ -46,7 +46,6 @@ A passive flow jet mirror and closed fairing mirrors are compared in CFD simulat
 <br>
 <br>
 <br>
-<br>
 
 #### Side Mirror Origin
 
@@ -54,7 +53,6 @@ A passive flow jet mirror and closed fairing mirrors are compared in CFD simulat
 
 - Closed Fairing
 
-<br>
 <br>
 <br>
 <br>
@@ -79,7 +77,6 @@ A passive flow jet mirror and closed fairing mirrors are compared in CFD simulat
 <br>
 <br>
 <br>
-<br>
 
 #### Side Mirror C
 
@@ -92,7 +89,6 @@ A passive flow jet mirror and closed fairing mirrors are compared in CFD simulat
   - Enough Size of Mirror Surface 
   - No edge with radius less than 2.5[mm]
 
-<br>
 <br>
 <br>
 <br>
