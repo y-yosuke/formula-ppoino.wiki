@@ -227,7 +227,6 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 ![fp024c_cfd_cl-comparison](https://user-images.githubusercontent.com/3119480/45804452-1c260d80-bcf7-11e8-8c4f-6384fd2c42d0.png)
 
 
-
 ### Streamline Comparison
 
 #### Streamlines around the mirrors (GIF Animation)
@@ -236,13 +235,13 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 #### Side Mirrorless
 
-<br>
-<br>
-<br>
-<br>
-<br>
-
 <img src="https://user-images.githubusercontent.com/3119480/44390377-1a3a2480-a568-11e8-9797-da082a9dcad5.png" width="60%" align="right" style="margin-left: 15px;">
+
+<br>
+<br>
+<br>
+<br>
+<br>
 
 #### Side Mirror Origin
 
