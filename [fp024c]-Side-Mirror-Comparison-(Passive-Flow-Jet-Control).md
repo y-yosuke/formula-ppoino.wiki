@@ -237,7 +237,7 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 <img src="https://user-images.githubusercontent.com/3119480/44390377-1a3a2480-a568-11e8-9797-da082a9dcad5.png" width="60%" align="right" style="margin-left: 15px;">
 
-- About 15-20 [deg] Upward Flow around the area for Side Mirrors
+- About 15-20 [deg] upward flow around the area for side mirrors
 
 <br>
 <br>
@@ -248,6 +248,8 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 #### Side Mirror Origin
 
 <img src="https://user-images.githubusercontent.com/3119480/44390376-1a3a2480-a568-11e8-9bfd-cc60e7e07b8e.png" width="60%" align="right" style="margin-left: 15px;">
+
+- The flow bends more than other side mirrors.
 
 <br>
 <br>
