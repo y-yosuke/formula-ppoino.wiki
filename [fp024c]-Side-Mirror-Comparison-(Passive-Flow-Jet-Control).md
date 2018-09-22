@@ -297,9 +297,25 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 <img src="https://user-images.githubusercontent.com/3119480/45868258-37108480-bdc0-11e8-9cbd-d99167db4e30.png" width="60%" align="right" style="margin-left: 15px;">
 
+- B
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
 #### Side Mirror C
 
 <img src="https://user-images.githubusercontent.com/3119480/45868261-37108480-bdc0-11e8-8518-133ff461c0f9.png" width="60%" align="right" style="margin-left: 15px;">
+
+- C
+
+<br>
+<br>
+<br>
+<br>
+<br>
 
 
 
