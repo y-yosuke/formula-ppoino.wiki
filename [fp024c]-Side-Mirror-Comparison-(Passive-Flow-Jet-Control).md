@@ -250,8 +250,8 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 <img src="https://user-images.githubusercontent.com/3119480/44390376-1a3a2480-a568-11e8-9bfd-cc60e7e07b8e.png" width="60%" align="right" style="margin-left: 15px;">
 
-- The flow bends more than other side mirrors.
-
+- The flow above the mirror is bent downward.
+  - seems to be one cause of lift force generation.
 <br>
 <br>
 <br>
