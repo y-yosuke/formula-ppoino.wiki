@@ -252,6 +252,7 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 - The flow above the mirror is bent downward.
   - seems to be one cause of lift force generation.
+
 <br>
 <br>
 <br>
