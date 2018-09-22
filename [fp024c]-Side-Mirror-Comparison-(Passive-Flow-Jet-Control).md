@@ -251,7 +251,7 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 <img src="https://user-images.githubusercontent.com/3119480/44390376-1a3a2480-a568-11e8-9bfd-cc60e7e07b8e.png" width="60%" align="right" style="margin-left: 15px;">
 
 - The flow above the mirror is bent downward.
-  - This seems to be one cause of lift force generation.
+  - This seems one cause of lift force generation.
 
 <br>
 <br>
@@ -293,7 +293,11 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 ![fp024c_cfd_u-mag_side-mirror-b-c_ym650_zoomin-more](https://user-images.githubusercontent.com/3119480/45868260-37108480-bdc0-11e8-8e18-abb39432c11f.gif)
 
+#### Side Mirror B
+
 <img src="https://user-images.githubusercontent.com/3119480/45868258-37108480-bdc0-11e8-9cbd-d99167db4e30.png" width="60%" align="right" style="margin-left: 15px;">
+
+#### Side Mirror C
 
 <img src="https://user-images.githubusercontent.com/3119480/45868261-37108480-bdc0-11e8-8518-133ff461c0f9.png" width="60%" align="right" style="margin-left: 15px;">
 
