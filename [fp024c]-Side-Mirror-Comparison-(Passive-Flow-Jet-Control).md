@@ -70,11 +70,11 @@ A passive flow jet mirror and closed fairing mirrors are compared in CFD simulat
 <img src="https://user-images.githubusercontent.com/3119480/44392209-a3ebf100-a56c-11e8-8d85-e413a028f218.png" align="right" width="50%">
 
 - Passive Flow Jet
+- Shape along Flow of "Side Mirrorless"
 - Road Legal
   - Enough Size of Mirror Surface 
   - No edge with radius less than 2.5[mm]
 
-<br>
 <br>
 <br>
 <br>
@@ -87,11 +87,11 @@ A passive flow jet mirror and closed fairing mirrors are compared in CFD simulat
 
 - Closed Fairing
 - Shape of Side Mirror B extended forward
+- Shape along Flow of "Side Mirrorless"
 - Road Legal
   - Enough Size of Mirror Surface 
   - No edge with radius less than 2.5[mm]
 
-<br>
 <br>
 <br>
 <br>
