@@ -338,8 +338,8 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 ## Summary
 
 - Drags
-  - The drag of Side Mirror B using "Passive Flow Jet Control" is the smallest in comparison with mirrors alone. However, the difference is small.
-  - The differences of the body drag due to the mirrors are larger than the differences of the drags of the mirrors alone.
-  - It is necessary to evaluate the difference of drag on the whole car.
+  - Compared to the mirrors alone, the drag of the Side Mirror B using "Passive Flow Jet Control" aimed at reducing drag is the smallest. However, the differences are small.
+  - The differences of the body drags due to the mirrors are larger than the differences of the drags of the mirrors alone.
+  - It is necessary to evaluate the drag on the whole car.
 - Downforce
   - 
