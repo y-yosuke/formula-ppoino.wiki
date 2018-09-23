@@ -210,7 +210,7 @@ Side Mirror C	|	0.0047	|	-0.0033	|	0.0085	|	-0.0003	|	-0.0002
 
 - Cds of only mirrors are almost similar.
   - Although the difference is small, "Side Mirror B" has the smallest drag.
-- Di
+- The difference of the body drag reduction by the mirror is larger than the difference of drag of the single mirror alone.
 
 ---
 
