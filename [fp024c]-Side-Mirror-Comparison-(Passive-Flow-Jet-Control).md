@@ -291,7 +291,9 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 #### Enlarged U-magnitude Comparison of Side Mirrors B and C
 
-![fp024c_cfd_u-mag_side-mirror-b-c_ym650_zoomin-more](https://user-images.githubusercontent.com/3119480/45868260-37108480-bdc0-11e8-8e18-abb39432c11f.gif)
+![fp024c_cfd_streamlines_side-mirror-b-c_ym650_zoomin-more_b](https://user-images.githubusercontent.com/3119480/45925699-9bb11800-bf55-11e8-9508-b8449325569e.gif)
+![fp024c_cfd_streamlines_side-mirror-b_ym650_zoomin-more_b](https://user-images.githubusercontent.com/3119480/45925698-9b188180-bf55-11e8-9cfe-577d6a6ac8aa.png)
+![fp024c_cfd_streamlines_side-mirror-c_ym650_zoomin-more_b](https://user-images.githubusercontent.com/3119480/45925700-9bb11800-bf55-11e8-991e-087b1efe100a.png)
 
 #### Side Mirror B
 
