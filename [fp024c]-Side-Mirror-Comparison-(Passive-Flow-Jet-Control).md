@@ -235,9 +235,8 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 ![fp024c_cfd_cl-comparison](https://user-images.githubusercontent.com/3119480/45804452-1c260d80-bcf7-11e8-8c4f-6384fd2c42d0.png)
 
-- The front lift can be reduced by designing mirrors along the flow.
-
-
+- Side Mirror B and C decrease the amount of downforce reduction.
+  - Reduction in downforce can be reduced by mirrors along the flow.
 
 ### Streamline Comparison
 
