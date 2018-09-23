@@ -342,4 +342,5 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
   - The differences of the body drags due to the mirrors are larger than the differences of the drags of the mirrors alone.
   - It is necessary to evaluate the drag on the whole car.
 - Downforce
-  - 
+  - The front donwforce decrease (lift increase) of "Side Mirror Origin" is remarkable.
+  - Side Mirror B and C
