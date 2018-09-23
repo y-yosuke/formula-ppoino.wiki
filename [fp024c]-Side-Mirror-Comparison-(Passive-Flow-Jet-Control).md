@@ -184,6 +184,8 @@ RF	|	0.0000	|	0.0003	|	0.0004	|	0.0006
 
 ![fp024c_cfd_coef-comparison](https://user-images.githubusercontent.com/3119480/45804453-1c260d80-bcf7-11e8-9007-ec8b1120ccb1.png)
 
+- Remarkable donwforce decrease (lift increase) of "Side Mirror Origin"
+
 
 ### Cd Comparison
 
