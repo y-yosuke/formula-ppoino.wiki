@@ -208,6 +208,9 @@ Side Mirror C	|	0.0047	|	-0.0033	|	0.0085	|	-0.0003	|	-0.0002
 
 ![fp024c_cfd_cd-comparison](https://user-images.githubusercontent.com/3119480/45804451-1c260d80-bcf7-11e8-8ce4-0fa5c4a1b730.png)
 
+- Cds of only mirrors are similar
+
+---
 
 ### Cl Comparison
 
