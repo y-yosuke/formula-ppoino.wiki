@@ -285,7 +285,7 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 <br>
 <br>
 
-### Comparison of Side Mirrors B and C - Detailed Streamlines / U-magnitude
+### Comparison of Side Mirrors B and C - Detailed Streamlines
 
 ![fp024c_cfd_streamlines_side-mirror-b-c_ym650_zoomin-more_b](https://user-images.githubusercontent.com/3119480/45925699-9bb11800-bf55-11e8-9508-b8449325569e.gif)
 
