@@ -307,9 +307,8 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 <img src="https://user-images.githubusercontent.com/3119480/45925698-9b188180-bf55-11e8-9cfe-577d6a6ac8aa.png" width="60%" align="right" style="margin-left: 15px;">
 
-- B
+- Jet flows are generated between the outer and inner fairings.
 
-<br>
 <br>
 <br>
 <br>
