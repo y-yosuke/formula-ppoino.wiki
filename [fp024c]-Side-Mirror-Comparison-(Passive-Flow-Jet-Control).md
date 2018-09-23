@@ -336,3 +336,6 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 ---
 
 ## Summary
+
+- The drag of Side Mirror B using "Passive Flow Jet Control" is the smallest in comparison with mirrors alone. However, the difference is small.
+- Car
