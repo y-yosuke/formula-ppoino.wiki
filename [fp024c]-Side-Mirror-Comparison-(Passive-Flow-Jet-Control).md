@@ -320,7 +320,7 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 
 <img src="https://user-images.githubusercontent.com/3119480/45925700-9bb11800-bf55-11e8-991e-087b1efe100a.png" width="60%" align="right" style="margin-left: 15px;">
 
-- C
+- The confluence point seems closer to the mirror than Side Mirror B.
 
 <br>
 <br>
