@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Ferrari introduced very interesting side mirrors for their 2018 F1 car. Toro Rosso and RedBull followed it.
+Ferrari introduced very interesting side mirrors for their 2018 F1 car. Toro Rosso and Red Bull followed it.
 
 - https://www.formula1.com/en/latest/technical/2018/4/tech-tuesday--how-ferraris-f1-car-has-evolved-from-2017-to-2018.html
 - https://www.autosport.com/f1/news/137239/toro-rosso-adds-ferraristyle-channelled-mirrors
