@@ -22,6 +22,7 @@ A passive flow jet mirror and closed fairing mirrors are compared in CFD simulat
 - Overall Width : 1800 [mm]
 - Wheel Base : 2650 [mm]
 - Road Legal Design
+- GitHub: https://github.com/y-yosuke/formula-ppoino
 
 ![fp-024c_cfd-model_overview](https://user-images.githubusercontent.com/3119480/44393143-dac30680-a56e-11e8-8336-48f1843bfbf2.png)
 
