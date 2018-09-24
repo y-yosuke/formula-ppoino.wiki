@@ -211,8 +211,8 @@ Side Mirror C	|	0.0047	|	-0.0033	|	0.0085	|	-0.0003	|	-0.0002
 
 ![fp024c_cfd_cd-comparison](https://user-images.githubusercontent.com/3119480/45804451-1c260d80-bcf7-11e8-8ce4-0fa5c4a1b730.png)
 
-- Cds of only mirrors are almost similar.
-  - Although the difference is small, "Side Mirror B" has the smallest drag.
+- The drags of only the mirrors are almost similar.
+  - Although the differences are small, "Side Mirror B" has the smallest drag.
 - The differences of the body drag reductions by the mirrors are larger than the differences of the drags of the only mirrors.
   - "Side Mirror Origin" has the largest reduction in body drag.
 
@@ -341,8 +341,8 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
 ## Summary
 
 - Drags
-  - Compared to the mirrors alone, the drag of the Side Mirror B using "Passive Flow Jet Control" aimed at reducing drag is the smallest. However, the differences are small.
-  - The differences of the body drags due to the mirrors are larger than the differences of the drags of the mirrors alone.
+  - Compared with only the mirrors, the drag of the Side Mirror B using "Passive Flow Jet Control" aimed at reducing drag is the smallest. However, the differences are small.
+  - The differences of the body drags due to the mirrors are larger than the differences of the drags of the mirrors only.
   - It is necessary to evaluate the drag on the whole car.
 - Downforce
   - The front donwforce decrease (lift increase) of "Side Mirror Origin" is remarkable.
