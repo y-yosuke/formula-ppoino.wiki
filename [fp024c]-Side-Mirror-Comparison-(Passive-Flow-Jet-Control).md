@@ -187,7 +187,7 @@ RF	|	0.0000	|	0.0003	|	0.0004	|	0.0006
 
 ![fp024c_cfd_coef-comparison](https://user-images.githubusercontent.com/3119480/45804453-1c260d80-bcf7-11e8-9007-ec8b1120ccb1.png)
 
-- Remarkable front donwforce decrease (lift increase) of "Side Mirror Origin"
+- Remarkable front downforce decrease (lift increase) of "Side Mirror Origin"
 
 ---
 
@@ -345,6 +345,6 @@ Side Mirror C	|	0.0037	|	0.0032	|	0.0012	|	-0.0004	|	-0.0003
   - The differences of the body drags due to the mirrors are larger than the differences of the drags of the mirrors only.
   - It is necessary to evaluate the drag on the whole car.
 - Downforce
-  - The front donwforce decrease (lift increase) of "Side Mirror Origin" is remarkable.
+  - The front downforce decrease (lift increase) of "Side Mirror Origin" is remarkablly large.
   - Side Mirror B and C decrease the amount of downforce reduction compared with Side Mirror Origin.
   - The shape of the mirror along the flow seems important for the downforce.
