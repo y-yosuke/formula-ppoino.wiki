@@ -26,9 +26,8 @@
 
 #### No Windscreen
 
-![fp-024d_cfd_origin-windscreen](https://user-images.githubusercontent.com/3119480/52478823-e02e0f00-2be9-11e9-85ae-a17d116df85f.png)
+<img src="https://user-images.githubusercontent.com/3119480/52478817-defce200-2be9-11e9-8c88-ff179de5ced1.png"  align="right" width="50%">
 
-![fp-024d_cfd_40mm-low-center](https://user-images.githubusercontent.com/3119480/52478817-defce200-2be9-11e9-8c88-ff179de5ced1.png)
 
 ![fp-024d_cfd_80mm-height](https://user-images.githubusercontent.com/3119480/52478820-df957880-2be9-11e9-86ff-ec8702140cf6.png)
 
