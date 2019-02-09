@@ -102,13 +102,12 @@
 
 ## Simulations
 
-SimScale Project: 
+SimScale Project: https://www.simscale.com/workbench/?pid=4379859629083448095&mi=spec%3A7ff5efa4-88d1-4330-a7f0-8d62f6e30e4a%2Cservice%3ASIMULATION%2Cstrategy%3A91
 
 ### Conditions
 
 - Freestream Velocity Magnitude Value : 30 [m/s]
 - Ride Height : Front / Rear = 110 [mm] / 110 [mm]
-- RF : Radiator Flow [m<sup>3</sup>/s]
 
 ### Results - Coefficients
 
