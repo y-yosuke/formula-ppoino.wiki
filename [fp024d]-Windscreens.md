@@ -28,12 +28,11 @@
 
 <img src="https://user-images.githubusercontent.com/3119480/52478817-defce200-2be9-11e9-8c88-ff179de5ced1.png"  align="right" width="50%">
 
+<img src="https://user-images.githubusercontent.com/3119480/52478820-df957880-2be9-11e9-86ff-ec8702140cf6.png"  align="right" width="50%">
 
-![fp-024d_cfd_80mm-height](https://user-images.githubusercontent.com/3119480/52478820-df957880-2be9-11e9-86ff-ec8702140cf6.png)
+<img src="https://user-images.githubusercontent.com/3119480/52478821-df957880-2be9-11e9-9482-a6fa476fc371.png"  align="right" width="50%">
 
-![fp-024d_cfd_80mm-low-center](https://user-images.githubusercontent.com/3119480/52478821-df957880-2be9-11e9-9482-a6fa476fc371.png)
-
-![fp-024d_cfd_no-windscreen](https://user-images.githubusercontent.com/3119480/52478822-df957880-2be9-11e9-9673-88d5afd4b25c.png)
+<img src="https://user-images.githubusercontent.com/3119480/52478822-df957880-2be9-11e9-9673-88d5afd4b25c.png"  align="right" width="50%">
 
 
 ---
