@@ -20,8 +20,7 @@
 
 #### Original Windscreen - Height 40mm
 
-<img src="https://user-images.githubusercontent.com/3119480/52478823-e02e0f00-2be9-11e9-85ae-a17d116df85f.png"  align="right" width="50%">
-
+- <img src="https://user-images.githubusercontent.com/3119480/52478823-e02e0f00-2be9-11e9-85ae-a17d116df85f.png"  align="right" width="50%">
 - Height 40mm
 
 #### No Windscreen
