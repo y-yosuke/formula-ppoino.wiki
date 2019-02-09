@@ -28,11 +28,11 @@
 
 <img src="https://user-images.githubusercontent.com/3119480/52478822-df957880-2be9-11e9-9673-88d5afd4b25c.png"  align="right" width="50%">
 
-#### Height 80mm
+#### Height 40mm - Low at Center
 
 <img src="https://user-images.githubusercontent.com/3119480/52478817-defce200-2be9-11e9-8c88-ff179de5ced1.png"  align="right" width="50%">
 
-#### Height 40mm - Low at Center
+#### Height 80mm
 
 <img src="https://user-images.githubusercontent.com/3119480/52478820-df957880-2be9-11e9-86ff-ec8702140cf6.png"  align="right" width="50%">
 
