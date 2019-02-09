@@ -20,45 +20,34 @@
 
 ![fp-024d_cfd_windscreens](https://user-images.githubusercontent.com/3119480/52478824-e02e0f00-2be9-11e9-8ea0-963bb4c53fa9.gif)
 
-<table border="1" cellspacing="0" cellpadding="5">
-<tr>
-
 #### Original Windscreen - Height 40mm
 
 <img src="https://user-images.githubusercontent.com/3119480/52478823-e02e0f00-2be9-11e9-85ae-a17d116df85f.png"  align="right" width="50%">
 
 - Height 40mm
 
-</tr>
-<tr>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 #### No Windscreen
 
 <img src="https://user-images.githubusercontent.com/3119480/52478822-df957880-2be9-11e9-9673-88d5afd4b25c.png"  align="right" width="50%">
 
-</tr>
-<tr>
-
 #### Height 40mm - Low at Center
 
 <img src="https://user-images.githubusercontent.com/3119480/52478817-defce200-2be9-11e9-8c88-ff179de5ced1.png"  align="right" width="50%">
-
-</tr>
-<tr>
 
 #### Height 80mm
 
 <img src="https://user-images.githubusercontent.com/3119480/52478820-df957880-2be9-11e9-86ff-ec8702140cf6.png"  align="right" width="50%">
 
-</tr>
-<tr>
-
 #### Height 80mm - Low at Center
 
 <img src="https://user-images.githubusercontent.com/3119480/52478821-df957880-2be9-11e9-9482-a6fa476fc371.png"  align="right" width="50%">
-
-</tr>
-</table>
 
 
 ---
