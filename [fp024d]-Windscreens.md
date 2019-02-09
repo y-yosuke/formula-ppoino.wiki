@@ -14,6 +14,8 @@
 - Road Legal Design
 - GitHub: https://github.com/y-yosuke/formula-ppoino
 
+![fp-024d_cfd_car-model_overview](https://user-images.githubusercontent.com/3119480/52474833-e23da100-2bdc-11e9-866f-1af6173ece59.png)
+
 ### Windscreen Models
 
 ![fp-024d_cfd_windscreens](https://user-images.githubusercontent.com/3119480/52478824-e02e0f00-2be9-11e9-8ea0-963bb4c53fa9.gif)
