@@ -44,6 +44,7 @@
 <img src="https://user-images.githubusercontent.com/3119480/52478817-defce200-2be9-11e9-8c88-ff179de5ced1.png"  align="right" width="50%">
 
 </tr>
+<tr>
 
 #### Height 80mm
 
