@@ -45,7 +45,7 @@ SimScale Project:
 
 - Freestream Velocity Magnitude Value : 30 [m/s]
 - Ride Height : Front / Rear = 110 [mm] / 110 [mm]
-- RF : Radiator Flow [m<sep>3</sep>/s]
+- RF : Radiator Flow [m<sup>3</sup>/s]
 
 ### Results - Coefficients
 
