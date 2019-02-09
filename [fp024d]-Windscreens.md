@@ -18,15 +18,11 @@
 
 ![fp-024d_cfd_windscreens](https://user-images.githubusercontent.com/3119480/52478824-e02e0f00-2be9-11e9-8ea0-963bb4c53fa9.gif)
 
-<section>
-
 #### Original Windscreen - Height 40mm
 
 <img src="https://user-images.githubusercontent.com/3119480/52478823-e02e0f00-2be9-11e9-85ae-a17d116df85f.png"  align="right" width="50%">
 
 - Height 40mm
-
-</section>
 
 #### No Windscreen
 
