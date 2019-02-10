@@ -206,6 +206,8 @@ L/D	|	0.0000	|	0.0335	|	0.0128	|	0.0137	|	-0.0010
 
 </tt>
 
+![fp024d_cfd_coef-diff_whole-car](https://user-images.githubusercontent.com/3119480/52530163-521a6b80-2d44-11e9-8aff-9c304c967f5f.png)
+
 ---
 
 ## Summary
