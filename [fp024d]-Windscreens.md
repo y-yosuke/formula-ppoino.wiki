@@ -114,7 +114,7 @@ SimScale Project: https://www.simscale.com/workbench/?pid=4379859629083448095&mi
 #### Original Windscreen (Height 40mm)
 
 Coef.	|	Whole Car	|	Body & Head	|	Body	|	Head	|	Fr Wheel	|	Rr Wheel
----	|	---	|	---	|	---	|	---	|	---	|	---
+:---	|	---:	|	---:	|	---:	|	---:	|	---:	|	---:
 Cm	|	0.0275	|	0.0023	|	0.0078	|	-0.0055	|	0.0212	|	0.0040
 Cd	|	0.5679	|	0.4565	|	0.4718	|	-0.0153	|	0.0491	|	0.0624
 Cl	|	-0.1925	|	-0.2303	|	-0.2465	|	0.0162	|	0.0306	|	0.0072
