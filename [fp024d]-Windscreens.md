@@ -174,7 +174,34 @@ L/D	|	-0.3399	|	-0.5038	|	-0.5066	|	-0.5833	|	0.6158	|	0.1034
 
 ## Comparisons
 
-### Coefficients and Radiator Flow Comparison
+### Coefficient Comparisons
+
+#### Whole Body
+
+<tt>
+
+Coef.	|	Original Windscreen	|	No Windscreen	|	Height 80mm	|	Height 40mm - Low Center	|	Height 80mm - Low Center
+:---	|	---:	|	---:	|	---:	|	---:	|	---:
+Cd	|	0.5679	|	0.6224	|	0.5703	|	0.5786	|	0.5692
+Cl	|	-0.1925	|	-0.1901	|	-0.1860	|	-0.1882	|	-0.1935
+Clf	|	-0.0688	|	-0.0544	|	-0.0679	|	-0.0673	|	-0.0635
+Clr	|	-0.1237	|	-0.1357	|	-0.1181	|	-0.1209	|	-0.1300
+CoP	|	0.6428	|	0.7136	|	0.6351	|	0.6423	|	0.6718
+L/D	|	-0.3389	|	-0.3054	|	-0.3262	|	-0.3252	|	-0.3399
+
+Differences from the Original Windscreen (Height 40mm)
+
+Coef.	|	Original Windscreen	|	No Windscreen	|	Height 80mm	|	Low Center Org Height	|	Low Center Height 80mm
+:---	|	---:	|	---:	|	---:	|	---:	|	---:
+Cd	|	0.0000	|	0.0545	|	0.0024	|	0.0107	|	0.0013
+Cl	|	0.0000	|	0.0024	|	0.0065	|	0.0043	|	-0.0010
+Clf	|	0.0000	|	0.0143	|	0.0009	|	0.0014	|	0.0052
+Clr	|	0.0000	|	-0.0119	|	0.0056	|	0.0029	|	-0.0062
+CoP	|	0.0000	|	0.0708	|	-0.0077	|	-0.0006	|	0.0289
+L/D	|	0.0000	|	0.0335	|	0.0128	|	0.0137	|	-0.0010
+RF	|	0.0000	|	-0.1626	|	-0.1626	|	-0.1626	|	-0.1626
+
+</tt>
 
 ---
 
