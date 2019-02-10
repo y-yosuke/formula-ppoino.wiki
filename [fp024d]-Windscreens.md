@@ -195,7 +195,7 @@ Differences from the Original Windscreen (Height 40mm)
 
 <tt>
 
-Coef. | Height 40mm Original | No Windscreen | Height 80mm | Height 40mm  Low Center | Height 80mm  Low Center
+Coef. | Height 40mm Original | No Windscreen | Height 80mm | Height 40mm <br> Low Center | Height 80mm <br> Low Center
 :---	|	---:	|	---:	|	---:	|	---:	|	---:
 Cd	|	0.0000	|	0.0545	|	0.0024	|	0.0107	|	0.0013
 Cl	|	0.0000	|	0.0024	|	0.0065	|	0.0043	|	-0.0010
