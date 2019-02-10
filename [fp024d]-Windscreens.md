@@ -214,7 +214,7 @@ Coef. | Height 40mm Original | No Windscreen | Height 80mm | Height 40mm - Low C
 
 Coef. | Height 40mm Original | No Windscreen | Height 80mm | Height 40mm - Low Center | Height 80mm - Low Center
 :---	|	---:	|	---:	|	---:	|	---:	|	---:
-Cd	|	-0.0153	|	0.0093	|	-0.0135	|	-0.0035	|	-0.0167
+Cd	|	**-0.0153**	|	0.0093	|	**-0.0135**	|	-0.0035	|	**-0.0167**
 Cl	|	0.0162	|	0.0200	|	0.0144	|	0.0155	|	0.0098
 
 </tt>
