@@ -221,5 +221,33 @@ Cl	|	0.0162	|	0.0200	|	0.0144	|	0.0155	|	0.0098
 
 ---
 
+### Cd Comparison
+
+<tt>
+
+Windscreen Type	|	Whole Car	|	Body	|	Head	|	Fr Wheel	|	Rr Wheel
+---	|	---:	|	---:	|	---:	|	---:	|	---:
+Origin (Height 40mm)	|	0.5679	|	0.4718	|	-0.0153	|	0.0491	|	0.0624
+No Windscreen	|	0.6224	|	0.5038	|	0.0093	|	0.0483	|	0.0610
+Height 80mm	|	0.5703	|	0.4721	|	-0.0135	|	0.0491	|	0.0627
+Height 40mm - Low Center	|	0.5786	|	0.4713	|	-0.0035	|	0.0488	|	0.0620
+Height 80mm - Low Center	|	0.5692	|	0.4738	|	-0.0167	|	0.0492	|	0.0629
+
+</tt>
+
+Cd Differences from the Original Windscreen (Height 40mm)
+
+<tt>
+
+Windscreen Type	|	Whole Car	|	Body	|	Head	|	Fr Wheel	|	Rr Wheel
+---	|	---:	|	---:	|	---:	|	---:	|	---:
+Origin (Height 40mm)	|	0.0000	|	0.0000	|	0.0000	|	0.0000	|	0.0000
+No Windscreen	|	0.0545	|	0.0320	|	0.0247	|	-0.0008	|	-0.0014
+Height 80mm	|	0.0024	|	0.0003	|	0.0018	|	0.0000	|	0.0003
+Height 40mm - Low Center	|	0.0107	|	-0.0005	|	0.0118	|	-0.0003	|	-0.0004
+Height 80mm - Low Center	|	0.0013	|	0.0020	|	-0.0014	|	0.0001	|	0.0005
+
+</tt>
+
 ## Summary
 
