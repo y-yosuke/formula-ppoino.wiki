@@ -249,5 +249,13 @@ Height 80mm - Low Center	|	0.0013	|	0.0020	|	-0.0014	|	0.0001	|	0.0005
 
 </tt>
 
+![fp024d_cfd_cd-diff](https://user-images.githubusercontent.com/3119480/52531245-9cf0af00-2d55-11e9-9c46-88119cd0974f.png)
+
+
+### Cl Comparison
+
+![fp024d_cfd_cl-diff](https://user-images.githubusercontent.com/3119480/52531247-9cf0af00-2d55-11e9-8dc7-0659f5e37ea6.png)
+
+
 ## Summary
 
