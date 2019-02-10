@@ -208,17 +208,6 @@ Coef. | Height 40mm Original | No Windscreen | Height 80mm | Height 40mm - Low C
 
 ![fp024d_cfd_coef-diff_whole-car](https://user-images.githubusercontent.com/3119480/52530475-847a9780-2d49-11e9-8a26-c95975fce485.png)
 
-#### Head
-
-<tt>
-
-Coef. | Height 40mm Original | No Windscreen | Height 80mm | Height 40mm - Low Center | Height 80mm - Low Center
-:---	|	---:	|	---:	|	---:	|	---:	|	---:
-Cd	|	**-0.0153**	|	0.0093	|	**-0.0135**	|	-0.0035	|	**-0.0167**
-Cl	|	0.0162	|	0.0200	|	0.0144	|	0.0155	|	0.0098
-
-</tt>
-
 ---
 
 ### Cd Comparison
@@ -226,12 +215,12 @@ Cl	|	0.0162	|	0.0200	|	0.0144	|	0.0155	|	0.0098
 <tt>
 
 Windscreen Type	|	Whole Car	|	Body	|	Head	|	Fr Wheel	|	Rr Wheel
----	|	---:	|	---:	|	---:	|	---:	|	---:
-Origin (Height 40mm)	|	0.5679	|	0.4718	|	-0.0153	|	0.0491	|	0.0624
-No Windscreen	|	0.6224	|	0.5038	|	0.0093	|	0.0483	|	0.0610
-Height 80mm	|	0.5703	|	0.4721	|	-0.0135	|	0.0491	|	0.0627
+---	|	---:		|	---:	|	---:	|	---:	|	---:
+Origin (Height 40mm)		|	0.5679	|	0.4718	| **-0.0153**	|	0.0491	|	0.0624
+No Windscreen			|	0.6224	|	0.5038	|	0.0093	|	0.0483	|	0.0610
+Height 80mm			|	0.5703	|	0.4721	| **-0.0135**	|	0.0491	|	0.0627
 Height 40mm - Low Center	|	0.5786	|	0.4713	|	-0.0035	|	0.0488	|	0.0620
-Height 80mm - Low Center	|	0.5692	|	0.4738	|	-0.0167	|	0.0492	|	0.0629
+Height 80mm - Low Center	|	0.5692	|	0.4738	| **-0.0167**	|	0.0492	|	0.0629
 
 </tt>
 
@@ -251,6 +240,7 @@ Height 80mm - Low Center	|	0.0013	|	0.0020	|	-0.0014	|	0.0001	|	0.0005
 
 ![fp024d_cfd_cd-diff](https://user-images.githubusercontent.com/3119480/52531245-9cf0af00-2d55-11e9-9c46-88119cd0974f.png)
 
+---
 
 ### Cl Comparison
 
