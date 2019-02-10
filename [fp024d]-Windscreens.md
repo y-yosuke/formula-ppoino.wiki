@@ -230,7 +230,7 @@ Cd Differences from the Original Windscreen (Height 40mm)
 
 Windscreen Type	|	Whole Car	|	Body	|	Head	|	Fr Wheel	|	Rr Wheel
 ---	|	---:	|	---:	|	---:	|	---:	|	---:
-Origin (Height 40mm)	|	0.0000	|	0.0000	|	0.0000	|	0.0000	|	0.0000
+Origin (Height 40mm)		|	0.0000	|	0.0000	|	0.0000	|	0.0000	|	0.0000
 No Windscreen	|	0.0545	|	0.0320	|	0.0247	|	-0.0008	|	-0.0014
 Height 80mm	|	0.0024	|	0.0003	|	0.0018	|	0.0000	|	0.0003
 Height 40mm - Low Center	|	0.0107	|	-0.0005	|	0.0118	|	-0.0003	|	-0.0004
