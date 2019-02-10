@@ -180,7 +180,7 @@ L/D	|	-0.3399	|	-0.5038	|	-0.5066	|	-0.5833	|	0.6158	|	0.1034
 
 <tt>
 
-Coef. | Original Windscreen | No Windscreen | Height 80mm | Height 40mm<br> - Low Center | Height 80mm<br> - Low Center
+Coef. | Original Windscreen | No Windscreen | Height 80mm | Height 40mm Low Center | Height 80mm Low Center
 :---	|	---:	|	---:	|	---:	|	---:	|	---:
 Cd	|	0.5679	|	0.6224	|	0.5703	|	0.5786	|	0.5692
 Cl	|	-0.1925	|	-0.1901	|	-0.1860	|	-0.1882	|	-0.1935
@@ -191,7 +191,7 @@ L/D	|	-0.3389	|	-0.3054	|	-0.3262	|	-0.3252	|	-0.3399
 
 Differences from the Original Windscreen (Height 40mm)
 
-Coef.	|	Original Windscreen	|	No Windscreen	|	Height 80mm	|	Low Center Org Height	|	Low Center Height 80mm
+Coef. | Original Windscreen | No Windscreen | Height 80mm | Height 40mm Low Center | Height 80mm Low Center
 :---	|	---:	|	---:	|	---:	|	---:	|	---:
 Cd	|	0.0000	|	0.0545	|	0.0024	|	0.0107	|	0.0013
 Cl	|	0.0000	|	0.0024	|	0.0065	|	0.0043	|	-0.0010
