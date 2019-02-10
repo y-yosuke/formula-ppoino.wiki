@@ -109,9 +109,7 @@ SimScale Project: https://www.simscale.com/workbench/?pid=4379859629083448095&mi
 - Freestream Velocity Magnitude Value : 30 [m/s]
 - Ride Height : Front / Rear = 110 [mm] / 110 [mm]
 
-### Results - Coefficients
-
-<tt>
+### Results - Coefficients <tt>
 
 #### Original Windscreen (Height 40mm)
 
