@@ -272,6 +272,14 @@ Height 80mm - Low Center	| -0.0010 | 0.0052 | -0.0062 |  0.0065 | -0.0064 | -0.0
 
 ![fp024d_cfd_cl-diff](https://user-images.githubusercontent.com/3119480/52531247-9cf0af00-2d55-11e9-8dc7-0659f5e37ea6.png)
 
+---
+
+### Streamline Comparisons
+
+#### Streamline Comparison - Front View
+
+![fp024d_cfd_windscreen_streamlines-comparison_org-all](https://user-images.githubusercontent.com/3119480/52549866-b60e6400-2e18-11e9-916a-c5c78f7b73e5.gif)
+
 
 ---
 
