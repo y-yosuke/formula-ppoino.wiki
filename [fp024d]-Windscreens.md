@@ -8,7 +8,7 @@ Windscreen in Formula car is installed for the following purposes.
 - Reducing the influence of turbulent flow generated in the cockpit opening
 
 In this study, 
-Several characteristic shapes of windscreens ware simulated and compared 
+several characteristic shapes of windscreens ware simulated and compared 
 to know fundamental characteristics of windscreens.
 
 ---
