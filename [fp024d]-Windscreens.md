@@ -323,6 +323,6 @@ Height 80mm - Low Center	| -0.0010 | 0.0052 | -0.0062 |  0.0065 | -0.0064 | -0.0
 
 ---
 
-- The "Original Windscreen (height 40mm)" is the best of these windscreens.
+- The "Original Windscreen (Height 40mm)" is the best of these windscreens.
 - If you want to increase the rear downforce, "Height 80mm - Low Center" is the best of these windscreens.
 
