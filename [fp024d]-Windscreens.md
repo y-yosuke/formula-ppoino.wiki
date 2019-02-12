@@ -284,6 +284,11 @@ Height 80mm - Low Center	| -0.0010 | 0.0052 | -0.0062 |  0.0065 | -0.0064 | -0.0
 
 ![fp024d_cfd_windscreen_streamlines-comparison_left_all](https://user-images.githubusercontent.com/3119480/52555088-1064f000-2e2c-11e9-9485-bfd2317b1f88.gif)
 
+#### Flow Vector and Pressure around the Head
+
+![fp024d_cfd_head_flow-pressure](https://user-images.githubusercontent.com/3119480/52613751-86239700-2ed2-11e9-9c1b-0a30c37f59ef.gif)
+
+
 ---
 
 ## Summary
