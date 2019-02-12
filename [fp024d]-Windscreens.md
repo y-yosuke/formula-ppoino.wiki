@@ -299,6 +299,7 @@ Height 80mm - Low Center	| -0.0010 | 0.0052 | -0.0062 |  0.0065 | -0.0064 | -0.0
 
 ![fp024d_cfd_head_flow-pressure](https://user-images.githubusercontent.com/3119480/52613751-86239700-2ed2-11e9-9c1b-0a30c37f59ef.gif)
 
+- In "No Windscreen" the flow from the upper side of the monocoque strikes the head almost directly.
 
 ---
 
