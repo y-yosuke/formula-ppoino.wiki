@@ -2,6 +2,11 @@
 
 ## Introduction
 
+Windscreen in Formula car is installed for the following purposes.
+
+- D
+- O
+
 ---
 
 ## Models
