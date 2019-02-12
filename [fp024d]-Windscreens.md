@@ -279,6 +279,8 @@ Height 80mm - Low Center	| -0.0010 | 0.0052 | -0.0062 |  0.0065 | -0.0064 | -0.0
 
 ![fp024d_cfd_cl-diff](https://user-images.githubusercontent.com/3119480/52531247-9cf0af00-2d55-11e9-8dc7-0659f5e37ea6.png)
 
+- Lift is generally working on the head.
+
 ---
 
 ### Streamline Comparisons
