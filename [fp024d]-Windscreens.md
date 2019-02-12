@@ -17,6 +17,7 @@ to know fundamental characteristics of windscreens.
 
 ### Model Car Overview
 
+- 2-seater Formula Style Car
 - Overall Length : 3980 [mm]
 - Overall Width : 1800 [mm]
 - Wheel Base : 2650 [mm]
