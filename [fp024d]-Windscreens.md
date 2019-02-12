@@ -4,8 +4,8 @@
 
 Windscreen in Formula car is installed for the following purposes.
 
-- D
-- O
+- Reducing the wind flow hitting the driver's head.
+- Reducing the influence of turbulent flow generated in the cockpit opening.
 
 ---
 
