@@ -244,6 +244,9 @@ Height 80mm - Low Center	| 0.0013 |  0.0020 | -0.0014 |  0.0001 |  0.0005
 
 ![fp024d_cfd_cd-diff](https://user-images.githubusercontent.com/3119480/52531245-9cf0af00-2d55-11e9-9c46-88119cd0974f.png)
 
+
+- For "Origin (Height 40mm)", "Height 80mm" and "Height 80mm - Low Center", forward forces (opposite to drag) work on the head.
+
 ---
 
 ### Cl Comparison of Each Part
