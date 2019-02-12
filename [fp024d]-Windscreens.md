@@ -320,3 +320,9 @@ Height 80mm - Low Center	| -0.0010 | 0.0052 | -0.0062 |  0.0065 | -0.0064 | -0.0
   But, Clf decreases, Clr increases, and the downforce distribution becomes rearward nearly 3%.
 - For "Origin (Height 40mm)", "Height 80mm" and "Height 80mm - Low Center", forward forces (opposite to drag) work on the head.
 - Lift works on the head in these simulations.
+
+---
+
+- The "Original Windscreen (height 40mm)" is the best of these windscreens.
+- If you want to increase the rear downforce, "Height 80mm - Low Center" is the best of these windscreens.
+
