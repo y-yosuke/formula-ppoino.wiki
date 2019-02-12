@@ -315,3 +315,8 @@ Height 80mm - Low Center	| -0.0010 | 0.0052 | -0.0062 |  0.0065 | -0.0064 | -0.0
 
 ## Summary
 
+- "No Windscreen" generates drag signifcantly and decreases the rear downforce.
+- Compared to "Original Windscreen", Cl, Cd and L/D of "Height 80 mm - Low Center" is about the same.
+  But, Clf decreases, Clr increases, and the downforce distribution becomes rearward nearly 3%.
+- For "Origin (Height 40mm)", "Height 80mm" and "Height 80mm - Low Center", forward forces (opposite to drag) work on the head.
+- Lift works on the head in these simulations.
