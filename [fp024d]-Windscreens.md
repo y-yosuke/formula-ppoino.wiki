@@ -210,7 +210,7 @@ Coef. | Height 40mm Original | No Windscreen | Height 80mm | Height 40mm - Low C
 
 ---
 
-### Cd Comparison
+### Cd Comparison of Each Part
 
 <tt>
 
@@ -242,7 +242,7 @@ Height 80mm - Low Center	| 0.0013 |  0.0020 | -0.0014 |  0.0001 |  0.0005
 
 ---
 
-### Cl Comparison
+### Cl Comparison of Each Part
 
 <tt>
 
