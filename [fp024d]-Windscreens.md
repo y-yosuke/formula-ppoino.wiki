@@ -209,6 +209,8 @@ Coef. | Height 40mm Original | No Windscreen | Height 80mm | Height 40mm - Low C
 ![fp024d_cfd_coef-diff_whole-car](https://user-images.githubusercontent.com/3119480/52530475-847a9780-2d49-11e9-8a26-c95975fce485.png)
 
 - "No Windscreen" generates drag signifcantly and decreases the rear downforce.
+- Compared to "Original Windscreen", Cl, Cd and L/D of "Height 80 mm - Low Center" is about the same.
+  But, Clf decreases, Clr increases, and the downforce distribution becomes nearly 3% behind.
 
 ---
 
