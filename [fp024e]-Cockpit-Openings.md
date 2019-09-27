@@ -285,7 +285,7 @@ Each Still Images
 ![fp024e_cfd_u-st-6_passenger-seat-fairing](https://user-images.githubusercontent.com/3119480/65774157-add12200-e178-11e9-8fc4-cc99cb6045a7.png)
 
 The flow disturbed by the cockpit opening is smaller, 
-the flow around the rear wing is faster and increases the rear downforce..
+the flow around the rear wing is faster and increases the rear downforce.
 
 ---
 
