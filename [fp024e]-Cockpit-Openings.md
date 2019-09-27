@@ -172,7 +172,7 @@ Coef.	|	Original<br> Cockpit Opening	|	Helmet on<br> Racing Position	|	Center Br
 ∆CoP	|	0.0000	|	0.0063	|	0.0214	|	0.0168	|	0.0242	|	0.0903
 ∆L/D	|	0.0000	|	-0.0078	|	-0.0070	|	-0.0189	|	-0.0173	|	-0.0413
 
-![Differences of Coefficients](images/fp024e_cfd_images/fp024e_cfd_coef-differences.png)
+![fp024e_cfd_coef-differences](https://user-images.githubusercontent.com/3119480/62006834-0d16b400-b181-11e9-8267-b99ba6c62440.png)
 
 ### Cd Comparison
 
@@ -196,7 +196,7 @@ Center Bridge & Helmet	|	-0.0061	|	-0.0071	|	0.0002	|	0.0008
 25mm Thicker Head Rest	|	-0.0062	|	-0.0069	|	0.0001	|	0.0006
 Passenger Seat Fairing	|	-0.0144	|	-0.0148	|	0.0002	|	0.0002
 
-![Cd Differences](images/fp024e_cfd_images/fp024e_cfd_cd-differences.png)
+![fp024e_cfd_cd-differences](https://user-images.githubusercontent.com/3119480/62006832-0d16b400-b181-11e9-882a-608ac63d9852.png)
 
 ### Cl Comparison
 
@@ -220,7 +220,7 @@ Center Bridge & Helmet	|	-0.0086	|	0.0003	|	-0.0089	|	-0.0088	|	-0.0001	|	0.0003
 25mm Thicker Head Rest	|	-0.0076	|	0.0021	|	-0.0097	|	-0.0077	|	-0.0001	|	0.0002
 Passenger Seat Fairing	|	-0.0180	|	0.0126	|	-0.0305	|	-0.0197	|	0.0008	|	0.0009
 
-![Cl Differences](images/fp024e_cfd_images/fp024e_cfd_cl-differences.png)
+![fp024e_cfd_cl-differences](https://user-images.githubusercontent.com/3119480/62006833-0d16b400-b181-11e9-9e63-f726acd04000.png)
 
 ### Cockpit Opening Area and Coefficients
 
