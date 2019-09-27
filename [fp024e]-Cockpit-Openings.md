@@ -297,4 +297,4 @@ the flow around the rear wing is faster and increases the rear downforce.
     - Increasing the rear downforce
 - The high pressure in front of the windshield at the front of the cockpit opening and in the front of the headrest at the rear of the cockpit seems to increase the front downforce.
 - The flow disturbed by the cockpit opening is smaller, 
-the flow around the rear wing is faster and increases the rear downforce..
+the flow around the rear wing is faster and increases the rear downforce.
