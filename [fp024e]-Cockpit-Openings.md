@@ -19,47 +19,45 @@ In this study, CFD calculations are performed on several types of formula-style 
 - Road Legal Design
 - GitHub: https://github.com/y-yosuke/formula-ppoino
 
-![fp024c_cfd_whole-car.jpg](images/fp024e_cfd_images/rhino/fp024e_cfd_whole-car.jpg)
+![fp024e_cfd_whole-car](https://user-images.githubusercontent.com/3119480/62784916-7a6c0280-bafa-11e9-8c04-1a864571c1c3.jpg)
 
 ### Cockpit Opening Models
 
-![fp024c_cfd_cockpit-openings.gif](images/fp024e_cfd_images/rhino/fp024e_cfd_cockpit-openings.gif)
+![fp024c_cfd_cockpit-openings](https://user-images.githubusercontent.com/3119480/62784881-6c1de680-bafa-11e9-8b16-7f7693038d79.gif)
 
 #### The Original Cockpit Opening
 
 - for the control data
 - Opening Area at Z610mm : 0.348 [m<sup>2</sup>]
-- ![Original Cockpit](images/fp024e_cfd_images/rhino/fp024e_cfd_original-cockpit.png)
-
+- ![fp024e_cfd_original-cockpit](https://user-images.githubusercontent.com/3119480/62784913-7a6c0280-bafa-11e9-90aa-46b947747756.png)
 
 #### Helmet on Racing Position
 
 - Opening Area at Z610mm : 0.324 [m<sup>2</sup>]
-- ![Helmet on Racing Position](images/fp024e_cfd_images/rhino/fp024e_cfd_helmet-on-racing-position.png)
-
+- ![fp024e_cfd_helmet-on-racing-position](https://user-images.githubusercontent.com/3119480/62784915-7a6c0280-bafa-11e9-9e6e-cedd7fe4276b.png)
 
 #### Cockpit Center Bridge
 
 - Opening Area at Z610mm : 0.313 [m<sup>2</sup>]
-- ![Center Bridge](images/fp024e_cfd_images/rhino/fp024e_cfd_center-bridge.png)
+- ![fp024e_cfd_center-bridge](https://user-images.githubusercontent.com/3119480/62784912-7a6c0280-bafa-11e9-91b1-b97f4906ce35.png)
 
 #### Cockpit Center Bridge with Helmet
 
 - Opening Area at Z610mm : 0.289 [m<sup>2</sup>]
-- ![Center Bridge with Helmet](images/fp024e_cfd_images/rhino/fp024e_cfd_center-bridge-with-helmet.png)
+- ![fp024e_cfd_center-bridge-with-helmet](https://user-images.githubusercontent.com/3119480/62784911-79d36c00-bafa-11e9-9902-0c5be2a72ffa.png)
 
 #### 25mm Thicker Headrest
 
 - Opening Area at Z610mm : 0.262 [m<sup>2</sup>]
-- ![25mm Thicker Headrest](images/fp024e_cfd_images/rhino/fp024e_cfd_25mm-thicker-headrest.png)
+- ![fp024e_cfd_25mm-thicker-headrest](https://user-images.githubusercontent.com/3119480/62785249-3f1e0380-bafb-11e9-8b2b-162352a60602.png)
 
 #### Passenger Seat Fairing
 
 - Opening Area at Z610mm : 0.000 [m<sup>2</sup>]
-- ![Passenger Seat Fairing](images/fp024e_cfd_images/rhino/fp024e_cfd_passenger-seat-fairing.png)
+- ![fp024e_cfd_passenger-seat-fairing](https://user-images.githubusercontent.com/3119480/62784917-7b049900-bafa-11e9-9285-35674e312f97.png)
 
 - However, because the CFD calculation model is mirrored at the center plane for reducing nodes, it is equivalent to the model with the driver and passenger seats both covered with fairings.
-    - ![Passenger Seat Fairing CFD Calc. Equivalent Model](images/fp024e_cfd_images/rhino/fp024e_cfd_passenger-seat-fairing_calculation-model.png)
+    - ![fp024e_cfd_passenger-seat-fairing_calculation-model](https://user-images.githubusercontent.com/3119480/62784909-79d36c00-bafa-11e9-9d59-cb93a0786adc.png)
 
 ---
 
