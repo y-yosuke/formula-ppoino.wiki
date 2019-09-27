@@ -233,7 +233,7 @@ Center Bridge & Helmet | 0.2887 | 0.5618 | -0.2008 | -0.0684 | -0.1324 | 0.6594 
 25mm Thicker Head Rest |0.2620 | 0.5618 | -0.1999 | -0.0666 | -0.1333 | 0.6667 | -0.3558
 Passenger Seat Fairing| 0.0000 | 0.5535 | -0.2102 | -0.0562 | -0.1540 | 0.7328 | -0.3797
 
-![Cockpit Open Area - Coef](images/fp024e_cfd_images/fp024e_cfd_graph_open-area-coef.png)
+![fp024e_cfd_graph_open-area-coef](https://user-images.githubusercontent.com/3119480/65774153-ac9ff500-e178-11e9-9e8f-f6dc5c96ef50.png)
 
 The overall trend seems as below.
 
@@ -244,45 +244,45 @@ The overall trend seems as below.
 
 The graphs other than the case of  passenger seat fairing are expanded as below.
 
-![Cockpit Open Area - Coef](images/fp024e_cfd_images/fp024e_cfd_graph_open-area-coef_2.png)
+![fp024e_cfd_graph_open-area-coef_2](https://user-images.githubusercontent.com/3119480/65774152-ac9ff500-e178-11e9-8717-b8deca078bc5.png)
 
 ### Pressure Comparison
 
-![Pressure Comparison GIF Animation](images/fp024e_cfd_images/fp024e_cfd_p-g_cokpit-openings.gif)
+![fp024e_cfd_p-g_cokpit-openings](https://user-images.githubusercontent.com/3119480/65774164-ae69b880-e178-11e9-8f36-1c8b5f703bc5.gif)
 
 Each Still Images
 
-![Original Cockpit Opening](images/fp024e_cfd_images/fp024e_cfd_p-1_original-cockpit-opening.png)
+![fp024e_cfd_p-1_original-cockpit-opening](https://user-images.githubusercontent.com/3119480/65774172-af024f00-e178-11e9-8a5d-2d716a128793.png)
 
-![Helmet on Racing Position](images/fp024e_cfd_images/fp024e_cfd_p-2_helmet-on-racing-position.png)
+![fp024e_cfd_p-2_helmet-on-racing-position](https://user-images.githubusercontent.com/3119480/65774171-af024f00-e178-11e9-8c13-099cfa414598.png)
 
-![Cockpit Center Bridge](images/fp024e_cfd_images/fp024e_cfd_p-3_cockpit-center-bridge.png)
+![fp024e_cfd_p-3_cockpit-center-bridge](https://user-images.githubusercontent.com/3119480/65774168-ae69b880-e178-11e9-8e37-0247393e2c93.png)
 
-![Cockpit Center Bridge with Helmet](images/fp024e_cfd_images/fp024e_cfd_p-4_cockpit-center-bridge-with-helmet.png)
+![fp024e_cfd_p-4_cockpit-center-bridge-with-helmet](https://user-images.githubusercontent.com/3119480/65774166-ae69b880-e178-11e9-87e1-3a3202aa8e33.png)
 
-![25mm Thicker Headrest](images/fp024e_cfd_images/fp024e_cfd_p-5_25mm-thicker-headrest.png)
+![fp024e_cfd_p-5_25mm-thicker-headrest](https://user-images.githubusercontent.com/3119480/65774176-af024f00-e178-11e9-8a04-41c62bb83792.png)
 
-![Passenger  Seat Fairing](images/fp024e_cfd_images/fp024e_cfd_p-6_passenger-seat-fairing.png)
+![fp024e_cfd_p-6_passenger-seat-fairing](https://user-images.githubusercontent.com/3119480/65774174-af024f00-e178-11e9-892e-9426ad3096fd.png)
 
 The high pressure in front of the windshield at the front of the cockpit opening and in the front of the headrest at the rear of the cockpit seems to increase the front downforce.
 
 ### U Magnitude and Streamline Comparison
 
-![U Magnitude and Streamline Comparison GIF Animation](images/fp024e_cfd_images/fp024e_cfd_u-st-g_cokpit-openings.gif)
+![fp024e_cfd_u-st-g_cokpit-openings](https://user-images.githubusercontent.com/3119480/65774154-ad388b80-e178-11e9-942e-b64715431f6a.gif)
 
 Each Still Images
 
-![Original Cockpit Opening](images/fp024e_cfd_images/fp024e_cfd_u-st-1_original-cockpit-opening.png)
+![fp024e_cfd_u-st-1_original-cockpit-opening](https://user-images.githubusercontent.com/3119480/65774158-add12200-e178-11e9-8ba8-16282ce6cd00.png)
 
-![Helmet on Racing Position](images/fp024e_cfd_images/fp024e_cfd_u-st-2_helmet-on-racing-position.png)
+![fp024e_cfd_u-st-2_helmet-on-racing-position](https://user-images.githubusercontent.com/3119480/65774156-add12200-e178-11e9-908d-d070bd4d7d84.png)
 
-![Cockpit Center Bridge](images/fp024e_cfd_images/fp024e_cfd_u-st-3_cockpit-center-bridge.png)
+![fp024e_cfd_u-st-3_cockpit-center-bridge](https://user-images.githubusercontent.com/3119480/65774155-ad388b80-e178-11e9-83a5-22740dbe321c.png)
 
-![Cockpit Center Bridge with Helmet](images/fp024e_cfd_images/fp024e_cfd_u-st-4_cockpit-center-bridge-with-helmet.png)
+![fp024e_cfd_u-st-4_cockpit-center-bridge-with-helmet](https://user-images.githubusercontent.com/3119480/65774160-add12200-e178-11e9-9148-e79e3736c02a.png)
 
-![25mm Thicker Headrest](images/fp024e_cfd_images/fp024e_cfd_u-st-5_25mm-thicker-headrest.png)
+![fp024e_cfd_u-st-5_25mm-thicker-headrest](https://user-images.githubusercontent.com/3119480/65774162-ae69b880-e178-11e9-93b0-04ceccedfd1b.png)
 
-![Passenger  Seat Fairing](images/fp024e_cfd_images/fp024e_cfd_u-st-6_passenger-seat-fairing.png)
+![fp024e_cfd_u-st-6_passenger-seat-fairing](https://user-images.githubusercontent.com/3119480/65774157-add12200-e178-11e9-8fc4-cc99cb6045a7.png)
 
 The flow disturbed by the cockpit opening is smaller, 
 the flow around the rear wing is faster and increases the rear downforce..
