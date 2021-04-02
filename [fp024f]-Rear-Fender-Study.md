@@ -1,4 +1,4 @@
-# [fp024f] Rear Fender Study
+# fp024f - Rear Fender Study
 
 ## Introduction
 
