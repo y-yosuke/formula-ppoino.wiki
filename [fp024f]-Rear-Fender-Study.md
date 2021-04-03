@@ -121,6 +121,8 @@ L/D	|	-0.3331	|	-0.5000	|	0.6205	|	0.1380
 RF	|	0.2358	|	m<sup>3</sup>/s	|		|	
 
 
-### Comparisons
+## Comparisons
+
+### Comparisons of Coefficients
 
 ## Summary
