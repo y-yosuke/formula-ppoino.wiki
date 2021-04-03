@@ -151,6 +151,8 @@ RF	|	0.0000	|	-0.0008	|	-0.0008	|	-0.0002	|	0.0285
 
 Differences from "Original Rear Fender (Control)" - Percentage
 
+Coef.	|   Control	| 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50mm H-D<br> Fin+UprFence 
+:---	|	---:	|	---:	|	---:	|	---:	|	---:	
 Cd	|	0.0000	|	-0.0710	|	-0.1275	|	-0.3051	|	0.0513
 Cl	|	0.0000	|	-0.9745	|	-2.9950	|	-1.3550	|	-1.8140
 Clf	|	0.0000	|	-2.0995	|	-4.8695	|	-1.7100	|	-4.6265
