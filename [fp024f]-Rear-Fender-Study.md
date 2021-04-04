@@ -149,6 +149,8 @@ Coef.	|   Control	| 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50m
 ∆L/D	|	0.0000	|	-0.0035	|	-0.0106	|	-0.0056	|	-0.0060	
 ∆RF	|	0.0000	|	-0.0008	|	-0.0008	|	-0.0002	|	0.0285	
 
+![fp024f_cfd_rr-fender_coef-diff_graph](https://user-images.githubusercontent.com/3119480/113500669-cafb6380-955a-11eb-808c-49a5dd03904e.png)
+
 <!--
 Differences from "Original Rear Fender (Control)" - Percentages
 
