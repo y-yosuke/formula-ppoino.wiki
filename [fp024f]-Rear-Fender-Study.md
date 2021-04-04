@@ -149,6 +149,7 @@ Coef.	|   Control	| 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50m
 ∆L/D	|	0.0000	|	-0.0035	|	-0.0106	|	-0.0056	|	-0.0060	
 ∆RF	|	0.0000	|	-0.0008	|	-0.0008	|	-0.0002	|	0.0285	
 
+<!--
 Differences from "Original Rear Fender (Control)" - Percentages
 
 Coef.	|   Control	| 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50mm H-D<br> Fin+UprFence 
@@ -160,5 +161,6 @@ Coef.	|   Control	| 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50m
 ∆CoP	|	0.0000	|	-0.6352	|	-1.0376	|	-0.1997	|	-1.5749
 ∆L/D	|	0.0000	|	-1.0462	|	-3.1265	|	-1.6652	|	-1.7617
 ∆RF	|	0.0000	|	-0.4706	|	-0.4676	|	-0.1229	|	17.5129
+-->
 
 ## Summary
