@@ -26,7 +26,7 @@ SimScale Project URL:
 
 ### Results - Coefficieints
 
-- NOTE) RF: Radiator Flow
+- NOTE - RF: Radiator Flow
 
 #### fp024f: Control / Recalc: Side Mirror C & Fr Fender Louver C3								
 								
