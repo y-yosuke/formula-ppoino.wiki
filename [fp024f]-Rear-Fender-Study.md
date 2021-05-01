@@ -12,6 +12,8 @@
 - Road Legal Design
 - GitHub: https://github.com/y-yosuke/formula-ppoino
 
+![fp024f_cfd_car-overview](https://user-images.githubusercontent.com/3119480/116775607-d03ac800-aa9e-11eb-9314-5e8e127051ed.png)
+
 ### Rear Fender Models
 
 
