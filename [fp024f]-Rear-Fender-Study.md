@@ -18,7 +18,7 @@
 
 #### List of Rear Fender Models
 
-- Control ( Recalculated: Side Mirror C & Fr Fender Louver C3 )
+- Control ( Recalculated: fp024c - Side Mirror C & Fr Fender Louver C3 )
 - 50mm Higher Deck
 - 50mm Higher Deck + Fairing Fin
 - 50mm Higher Deck + Fairing Box
