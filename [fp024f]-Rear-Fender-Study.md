@@ -18,7 +18,7 @@
 
 #### List of Rear Fender Models
 
-- Control
+- Control ( Recalculated: Side Mirror C & Fr Fender Louver C3 )
 - 50mm Higher Deck
 - 50mm Higher Deck + Fairing Fin
 - 50mm Higher Deck + Fairing Box
@@ -63,7 +63,7 @@ SimScale Project URL:
 - NOTE
   - RF: Radiator Flow
 
-#### fp024f: Control / Recalc: Side Mirror C & Fr Fender Louver C3								
+#### fp024f: Control								
 								
 Coef.	|	Whole Car	|	Body	|	Fr Wheel	|	Rr Wheel
 :---	|	---:	|	---:	|	---:	|	---:
