@@ -191,4 +191,21 @@ Coef.	|   Control	| 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50m
 ∆RF	|	0.0000	|	-0.4706	|	-0.4676	|	-0.1229	|	17.5129
 -->
 
+### Comparison of Raditator Flows and Distributions
+
+![fp024f_paraview_radiator_control](https://user-images.githubusercontent.com/3119480/115107288-d90ea280-9fa4-11eb-808f-d0fbd695ce2e.png)
+
+![fp024f_paraview_radiator_50mm-higher-deck](https://user-images.githubusercontent.com/3119480/115107282-d449ee80-9fa4-11eb-8549-7160264c9668.png)
+
+![fp024f_paraview_radiator_50mm-higher-deck_fairing-fin](https://user-images.githubusercontent.com/3119480/115107277-d0b66780-9fa4-11eb-8856-9acc5b3560ad.png)
+
+![fp024f_paraview_radiator_50mm-higher-deck_fairing-box](https://user-images.githubusercontent.com/3119480/115107273-c98f5980-9fa4-11eb-8ea9-e7b4cdd38517.png)
+
+![fp024f_paraview_radiator_50mm-higher-deck_fairing-fin_upper-fance](https://user-images.githubusercontent.com/3119480/115107275-ceeca400-9fa4-11eb-8af9-5ea816d484bb.png)
+
+![fp024f_paraview_radiator_control_louvre](https://user-images.githubusercontent.com/3119480/115107286-d6ac4880-9fa4-11eb-9cf7-878f37031de7.png)
+
+![fp024f_paraview_radiator_50mm-higher-deck_louvre](https://user-images.githubusercontent.com/3119480/115107278-d2802b00-9fa4-11eb-8a81-fad104edf808.png)
+
+
 ## Summary
