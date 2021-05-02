@@ -16,6 +16,9 @@
 
 ### Rear Fender Models
 
+![fp024f_cfd-gif_rr-fender-50mm-higher-deck_comparisons](https://user-images.githubusercontent.com/3119480/116800935-5b1fcf00-ab40-11eb-954a-c3d35d6dbba5.gif)
+
+![fp024f_cfd-gif_rr-fender-50mm-higher-deck_louvre-comparisons](https://user-images.githubusercontent.com/3119480/116800961-aa65ff80-ab40-11eb-8d1e-463e54f2fcfe.gif)
 
 ## Simulations
 
