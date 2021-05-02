@@ -26,13 +26,13 @@
 - Control + Radiator Outlet Louvre
 - 50mm Higher Deck + Radiator Outlet Louvre
 
-#### GIF Animations for Comparisons
+#### GIF Animations of the Models
 
 ![fp024f_cfd-gif_rr-fender-50mm-higher-deck_comparisons](https://user-images.githubusercontent.com/3119480/116800935-5b1fcf00-ab40-11eb-954a-c3d35d6dbba5.gif)
 
 ![fp024f_cfd-gif_rr-fender-50mm-higher-deck_louvre-comparisons](https://user-images.githubusercontent.com/3119480/116800961-aa65ff80-ab40-11eb-8d1e-463e54f2fcfe.gif)
 
-#### Still Images of The Each Models
+#### Still Images of the Each Models
 
 ![fp024f_cfd-label-small_00_control](https://user-images.githubusercontent.com/3119480/116800905-172cca00-ab40-11eb-9845-5a0ee27e5a57.png)
 
