@@ -32,7 +32,7 @@
 
 ![fp024f_cfd-gif_rr-fender-50mm-higher-deck_louvre-comparisons](https://user-images.githubusercontent.com/3119480/116800961-aa65ff80-ab40-11eb-8d1e-463e54f2fcfe.gif)
 
-#### Still Images of the Each Models
+#### Still Images of the Each Model
 
 ![fp024f_cfd-label-small_00_control](https://user-images.githubusercontent.com/3119480/116800905-172cca00-ab40-11eb-9845-5a0ee27e5a57.png)
 
