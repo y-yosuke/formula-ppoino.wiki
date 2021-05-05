@@ -206,6 +206,22 @@ Coef.	|   Control	| 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50m
 
 ### Comparison of Raditator Flows and Distributions
 
+#### Comparison of Radiator Flows
+
+| Fender and Radiator Outlet Types |  Radiator Flow m^3/s |
+|  :--- | ---:  |
+| Control | 0.1628 |
+| Rr Fender 50mm Higher Deck | 0.1620 |
+| Rr Fender 50mm Higher Deck + Fin | 0.1620 |
+| Rr Fender 50mm Higher Deck + Box | 0.1626 |
+| Rr Fender 50mm Higher Deck + Fin + Upper Fence | 0.1913 |
+| Control + Radiator Louvre | 0.2447 |
+| Rr Fender - 50mm Higher Deck + Radiator Louvre | 0.2358 |
+
+![fp024f_cfd_rr-fender_radiator-flow_graph](https://user-images.githubusercontent.com/3119480/117108898-d0003c80-adbe-11eb-87c1-032593136837.png)
+
+#### Comparison of Raditator Flow Distributions
+
 ![fp024f_paraview_radiator_control](https://user-images.githubusercontent.com/3119480/115107288-d90ea280-9fa4-11eb-808f-d0fbd695ce2e.png)
 
 ![fp024f_paraview_radiator_50mm-higher-deck](https://user-images.githubusercontent.com/3119480/115107282-d449ee80-9fa4-11eb-8549-7160264c9668.png)
