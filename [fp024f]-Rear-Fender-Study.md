@@ -185,21 +185,7 @@ Coef.	| Control | 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50mm 
 ∆L/D	|	0.0000	|	-0.0035	|	-0.0106	|	-0.0056	|	-0.0060	|	0.0133	|	0.0049
 ∆RF  m<sup>3</sup>/s	|	0.0000	|	-0.0008	|	-0.0008	|	-0.0002	|	0.0285	|	0.0819	|	0.0730
 
-<!--
-Differences from "Original Rear Fender (Control)" - Percentages
-
-Coef.	|   Control	| 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50mm H-D<br> Fin+UprFence 
-:---	|	---:	|	---:	|	---:	|	---:	|	---:	
-∆Cd	|	0.0000	|	-0.0710	|	-0.1275	|	-0.3051	|	0.0513
-∆Cl	|	0.0000	|	-0.9745	|	-2.9950	|	-1.3550	|	-1.8140
-∆Clf	|	0.0000	|	-2.0995	|	-4.8695	|	-1.7100	|	-4.6265
-∆Clr	|	0.0000	|	-0.3331	|	-1.9263	|	-1.1526	|	-0.2105
-∆CoP	|	0.0000	|	-0.6352	|	-1.0376	|	-0.1997	|	-1.5749
-∆L/D	|	0.0000	|	-1.0462	|	-3.1265	|	-1.6652	|	-1.7617
-∆RF	|	0.0000	|	-0.4706	|	-0.4676	|	-0.1229	|	17.5129
--->
-
-![fp024f_cfd_rr-fender_coef-diff_graph](https://user-images.githubusercontent.com/3119480/113500669-cafb6380-955a-11eb-808c-49a5dd03904e.png)
+<img style="width: 100%;" alt="fp024f_cfd-graph_rr-fender_coef-diff" src="https://user-images.githubusercontent.com/3119480/117277062-7705d680-ae9a-11eb-9443-0bb746e43bbe.png">
 
 - Fin increases downforces best
 - Box decreases drag 
@@ -208,17 +194,7 @@ Coef.	|   Control	| 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50m
 
 #### Comparison of Radiator Flows
 
-| Fender and Radiator Outlet Types |  Radiator Flow m^3/s |
-|  :--- | ---:  |
-| Control | 0.1628 |
-| Rr Fender 50mm Higher Deck | 0.1620 |
-| Rr Fender 50mm Higher Deck + Fin | 0.1620 |
-| Rr Fender 50mm Higher Deck + Box | 0.1626 |
-| Rr Fender 50mm Higher Deck + Fin + Upper Fence | 0.1913 |
-| Control + Radiator Louvre | 0.2447 |
-| Rr Fender - 50mm Higher Deck + Radiator Louvre | 0.2358 |
-
-![fp024f_cfd_rr-fender_radiator-flow_graph](https://user-images.githubusercontent.com/3119480/117108898-d0003c80-adbe-11eb-87c1-032593136837.png)
+<img style="width: 100%;" alt="fp024f_cfd-graph_rr-fender_radiator-flow" src="https://user-images.githubusercontent.com/3119480/117277086-7a995d80-ae9a-11eb-9bf1-dd077a930123.png">
 
 #### Comparison of Raditator Flow Distributions
 
