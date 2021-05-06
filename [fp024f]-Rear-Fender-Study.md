@@ -163,7 +163,7 @@ RF	|	0.2358	|	m<sup>3</sup>/s	|		|
 
 Comparison of the Whole Body Coefficients
 
-Coef.	| Control | 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50mm H-D<br> Fin+UprFence | Control + Rad. Louver | 50mm H-D<br> Std + Rad. Louver
+Coef.	| Control | 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50mm H-D<br> Fin+UprFence | Control<br>+ Rad. Louver | 50mm H-D<br> Std<br> + Rad. Louver
 :---	|	---:	|	---:	|	---:	|	---:	|	---:	|	---:	|	---:	
 CCd	|	0.5688	|	0.5684	|	0.5681	|	0.5671	|	0.5691	|	0.5662	|	0.5674
 Cl	|	-0.1923	|	-0.1941	|	-0.1980	|	-0.1949	|	-0.1958	|	-0.1839	|	-0.1890
