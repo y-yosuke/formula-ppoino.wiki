@@ -230,6 +230,8 @@ Coef.	| Control | 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50mm 
 
 ![fp024f_cfd-apng_floor-pressure_comparison_50mm-higher-deck-louver](https://user-images.githubusercontent.com/3119480/117541335-5ed6b880-b04e-11eb-8743-25e440a90b56.png)
 
+![fp024f_cfd-apng_floor-pressure_comparison_control-50mm-higher-deck-louver](https://user-images.githubusercontent.com/3119480/117541733-2fc14680-b050-11eb-9f9e-3f90dfddcc24.png)
+
 
 
 
