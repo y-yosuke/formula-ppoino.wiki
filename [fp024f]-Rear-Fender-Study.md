@@ -202,6 +202,8 @@ Coef.	| Control | 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50mm 
 
 #### Comparison of Raditator Flow Distributions
 
+![fp024f_cfd-gif_radiator-flow_comparison](https://user-images.githubusercontent.com/3119480/117534107-004c1300-b02b-11eb-9bd5-23fefd905753.gif)
+
 ![fp024f_paraview_radiator_control](https://user-images.githubusercontent.com/3119480/115107288-d90ea280-9fa4-11eb-808f-d0fbd695ce2e.png)
 
 ![fp024f_paraview_radiator_50mm-higher-deck](https://user-images.githubusercontent.com/3119480/115107282-d449ee80-9fa4-11eb-8549-7160264c9668.png)
