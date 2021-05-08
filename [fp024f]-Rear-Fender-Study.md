@@ -187,8 +187,12 @@ Coef.	| Control | 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50mm 
 
 <img style="width: 100%;" alt="fp024f_cfd-graph_rr-fender_coef-diff" src="https://user-images.githubusercontent.com/3119480/117277062-7705d680-ae9a-11eb-9443-0bb746e43bbe.png">
 
-- Fin increases downforces best
-- Box decreases drag 
+- "Rr Fender 50mm Higher Deck + **Fin**" increases front and rear downforces best.
+- Front and rear downforce increasements of "Rr Fender 50mm Higher Deck + **Box**"  are around half compared to the "Fin" type.
+- "Rr Fender 50mm Higher Deck + **Box**" has slight adavntage with drag decreasement compared to the "Fin" type
+  - It may be possible to reduce drag by developing "Box" shape.
+- "Rr Fender 50mm Higher Deck + Fin + **Upper Fence**" spoils the rear downforce improved by "Fin" shape, but it has the effect of increasing the radiator flow which will be described later.
+- Radiator outlet louvres reduce downforce, but "Rr Fender 50mm Higher Deck + Radiator Louvre"  reduces the reduction.
 
 ### Comparison of Raditator Flows and Distributions
 
