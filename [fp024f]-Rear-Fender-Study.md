@@ -6,7 +6,6 @@ Since there was room to raise the rear fender deck by 50 mm, I simulated some re
 
 <img alt="" src="https://user-images.githubusercontent.com/3119480/77310878-7071d980-6d42-11ea-9c2f-8fd9c74c87ac.png">
 
-
 ## Simulation Models
 
 ### Model Car Overview
