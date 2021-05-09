@@ -235,7 +235,7 @@ Coef.	| Control | 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50mm 
 
 ![fp024f_cfd-apng_floor-pressure_comparison_50mm-higher-deck-louver](https://user-images.githubusercontent.com/3119480/117541335-5ed6b880-b04e-11eb-8743-25e440a90b56.png)
 
-The radiator outlet louvres seem to reduce downforce by reducing the low pressure on the underside of the floor.
+- The radiator outlet louvres seem to reduce downforce by reducing the low pressure on the underside of the floor.
 
 #### Animation PNG of comparison between Rr Fender "Control" and "50mm Higher Deck" with Radiator Louvre
 
