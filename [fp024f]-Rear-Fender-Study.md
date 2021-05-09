@@ -249,5 +249,5 @@ Coef.	| Control | 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50mm 
 - The "50mm Higher Deck" model reduces the drop in aerodynamic performance when a radiator outlet louver is installed.
 - Among the "50mm Higher Deck" models,
   - "Fin" type increases downforce both front and rear best,
-  - "Box" type has the potential for low drag shapes,
+  - "Box" type has a potential for low drag shapes,
   - "Upper Fence" spoils the increase in "Fin" type rear downforce, but increases the radiator flow.
