@@ -8,3 +8,5 @@ Welcome to the formula-ppoino wiki!
   - https://github.com/y-yosuke/formula-ppoino/wiki/%5Bfp024d%5D-Windscreens
 - [[fp024e] Cockpit Openings](https://github.com/y-yosuke/formula-ppoino/wiki/%5Bfp024e%5D-Cockpit-Openings)
   - https://github.com/y-yosuke/formula-ppoino/wiki/%5Bfp024e%5D-Cockpit-Openings
+- [[fp024f] Rear Fender Study](https://github.com/y-yosuke/formula-ppoino/wiki/%5Bfp024f%5D-Rear-Fender-Study)
+  - https://github.com/y-yosuke/formula-ppoino/wiki/%5Bfp024f%5D-Rear-Fender-Study
