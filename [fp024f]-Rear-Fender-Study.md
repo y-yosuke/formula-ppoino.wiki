@@ -241,7 +241,6 @@ The radiator outlet louvres seem to reduce downforce by reducing the low pressur
 
 ![fp024f_cfd-apng_floor-pressure_comparison_control-50mm-higher-deck-louver](https://user-images.githubusercontent.com/3119480/117541733-2fc14680-b050-11eb-9f9e-3f90dfddcc24.png)
 
-
-
+- Comparing the 2 models with radiator louvers, "50mm Higher Deck" seems to have a slightly stronger low pressure on the underside of the floor.
 
 ## Summary
