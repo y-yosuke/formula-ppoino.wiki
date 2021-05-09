@@ -200,6 +200,11 @@ Coef.	| Control | 50mm H-D<br> Std | 50mm H-D<br> Fin | 50mm H-D<br> Box | 50mm 
 
 <img style="width: 100%;" alt="fp024f_cfd-graph_rr-fender_radiator-flow" src="https://user-images.githubusercontent.com/3119480/117277086-7a995d80-ae9a-11eb-9bf1-dd077a930123.png">
 
+- 4 cases: "Control", "Rr Fender 50mm Higher Deck", "Rr Fender 50mm Higher Deck + Fin" and "Rr Fender 50mm Higher Deck + Box" are almost the same.
+- "Rr Fender 50mm Higher Deck + Fin + Upper Fence" has the highest radiator flow rate among the models without louvers, which is about 18% higher.
+- "Rr Fender-50mm Higher Deck + Radiator Louvre" has about 3.6% less radiator flow rate than "Control + Radiator Louvre".
+  -  But as mentioned above, it has less adverse effect on downforce.
+
 #### Comparison of Raditator Flow Distributions
 
 ![fp024f_cfd-gif_radiator-flow_comparison](https://user-images.githubusercontent.com/3119480/117534107-004c1300-b02b-11eb-9bd5-23fefd905753.gif)
